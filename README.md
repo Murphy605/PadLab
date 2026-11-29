@@ -195,6 +195,12 @@ PadLab 使用 GPL-3.0-only 开源。
 
 PadLab 是独立社区项目，与 EasySMX 无官方关联，也不代表 EasySMX 官方立场。
 
+### 版权与原创来源
+
+**Copyright (C) 2026 Murphy605**。原创项目及项目研发：Murphy605（PadLab）；PadLab 中 AME 的原始实现采用 AI 辅助研发。声明仅涉及作者实际有权授权的原创材料，详见 [COPYRIGHT.txt](COPYRIGHT.txt)。
+
+历史版本 [0.1.0](https://github.com/Murphy605/PadLab/releases/tag/v0.1.0) 与 [0.2.5](https://github.com/Murphy605/PadLab/releases/tag/v0.2.5) 的版权归属补充不改变原 GPL-3.0-only 授权，也不增加第 7 条附加条件。请遵守 GPL 的适用义务，并在再分发时保留准确的版权与来源信息。PadLab 官方发行免费，合法的第三方收费分发不被 GPL 禁止。
+
 ## 项目历史
 
 PadLab 保留项目从早期实验、硬件研究到当前产品化开发过程中的历史记录。
@@ -399,6 +405,12 @@ This license applies only to original material that PadLab has the right to lice
 - Other third-party material
 
 PadLab is an independent community project and is not affiliated with or endorsed by EasySMX.
+
+### Copyright and original attribution
+
+**Copyright (C) 2026 Murphy605**. Original project and project development: Murphy605 (PadLab); the original AME implementation in PadLab was developed with AI assistance. This notice concerns original material that the author has the right to license. See [COPYRIGHT.txt](COPYRIGHT.txt).
+
+The copyright clarifications for historical releases [0.1.0](https://github.com/Murphy605/PadLab/releases/tag/v0.1.0) and [0.2.5](https://github.com/Murphy605/PadLab/releases/tag/v0.2.5) do not change their original GPL-3.0-only grants or add Section 7 terms. Please comply with applicable GPL obligations and retain accurate copyright and origin information when redistributing the covered material. Official PadLab releases are free of charge; lawful third-party commercial redistribution is permitted under the GPL.
 
 ## Project History
 
