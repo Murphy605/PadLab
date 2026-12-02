@@ -1,34 +1,109 @@
-# PadLab
+<p align="center">
+  <img src="docs/assets/promo/00-hero.svg" width="100%" alt="PadLab — Controller Studio">
+</p>
 
+> [!NOTE]
+> **独立项目声明 / Independent Project**  
 > PadLab 是独立开源社区项目，并非 EasySMX 官方软件，也不代表 EasySMX 官方立场。  
 > PadLab is an independent open-source community project. It is not official EasySMX software and does not represent EasySMX.
 
-[![Release](https://img.shields.io/github/v/release/Murphy605/PadLab?color=218F7F)](https://github.com/Murphy605/PadLab/releases/latest) ![Platform](https://img.shields.io/badge/platform-Windows-4E8DC2) [![License](https://img.shields.io/badge/license-GPL--3.0--only-62798C)](LICENSE)
+<p align="center">
+  <a href="https://github.com/Murphy605/PadLab/releases/latest"><img src="https://img.shields.io/github/v/release/Murphy605/PadLab?color=218F7F" alt="Release"></a>
+  <img src="https://img.shields.io/badge/platform-Windows-4E8DC2" alt="Platform: Windows">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--only-62798C" alt="License: GPL-3.0-only"></a>
+</p>
 
-面向 Windows 的免费开源手柄配置工具。目前支持 EasySMX D10 的有线及 2.4G 连接。  
-Free and open-source controller customization for Windows. Currently supports wired and 2.4 GHz connections for EasySMX D10.
+<p align="center">
+  <strong>面向 Windows 的免费开源手柄配置工具</strong><br>
+  Free and open-source controller customization for Windows.<br>
+  当前支持 / Currently supported: <strong>EasySMX D10 · Wired USB / 2.4 GHz</strong>
+</p>
 
-**[下载最新版本 / Download latest release](https://github.com/Murphy605/PadLab/releases/latest)** · [发行记录 / Releases](https://github.com/Murphy605/PadLab/releases)
+<p align="center">
+  <strong><a href="https://github.com/Murphy605/PadLab/releases/latest">下载最新版本 / Download latest release</a></strong>
+</p>
 
-## 导视 / Navigation
+<p align="center">
+  <a href="#features">核心功能 / Features</a> · <a href="#guide">使用教程 / User Guide</a> · <a href="docs/DEVELOPMENT.md">开发说明 / Development Notes</a>（中英双语 / Bilingual）<br>
+  <a href="HISTORY.zh-CN.md">开发历程</a> · <a href="HISTORY.md">Development Journey</a> · <a href="docs/PROJECT_HISTORY.zh-CN.md">项目历史</a> · <a href="docs/PROJECT_HISTORY.md">Project History</a> · <a href="#feedback">反馈与社区 / Community</a>
+</p>
 
-- 安装说明 / Installation: [v0.4.2 Release](https://github.com/Murphy605/PadLab/releases/tag/v0.4.2)（内附 README_FIRST.txt / includes README_FIRST.txt in the release bundle）
-- 历史安装教程 / Historical setup guide: [0.1.0 English only](https://github.com/Murphy605/PadLab/blob/2eb65f3125743a06e2304ea7b5607578b970a28d/docs/setup/ENGLISH_SETUP_GUIDE.md)（非当前版本教程 / Not a current-version guide）
-- 开发方式与参与规则 / Development and participation: [中文](CONTRIBUTING.zh-CN.md) · [English](CONTRIBUTING.md)
-- 项目历史 / Project history: [中文](HISTORY.zh-CN.md) · [English](HISTORY.md)
-- 许可证与版权 / License and copyright: [LICENSE](LICENSE) · [COPYRIGHT](COPYRIGHT.txt) · [Third-party licenses](licenses/)
+<a name="features"></a>
 
-首页与中英文教程正在整理。本页为过渡版本。  
-The homepage and bilingual setup guides are being reorganized. This is a transitional page.
+## 核心功能 / Core Features
+
+### 01 · 六轴体感 / Motion Control
+
+![六轴体感功能 / Motion Control](docs/assets/promo/01-motion.svg)
+
+![英文实机：倾斜控制、鼠标体感、摇杆体感与体感绑定 / Tilt Control, Gyro mouse, Gyro Stick and Motion Bindings](docs/assets/gui/01-motion.svg)
+
+### 02 · 摇杆与扳机 / Stick & Trigger Tuning
+
+![摇杆与扳机调校 / Stick & Trigger Tuning](docs/assets/promo/02-stick-trigger.svg)
+
+![英文实机：摇杆与扳机调校 / Stick and trigger tuning interface](docs/assets/gui/02-stick-trigger.svg)
+
+### 03 · 按键与映射 / Input Mapping
+
+![按键与映射 / Input Mapping](docs/assets/promo/03-input-mapping.svg)
+
+![英文实机：按键、模拟轴及四方向映射 / Button, analog axis and four-direction mapping](docs/assets/gui/03-input-mapping.svg)
+
+### 04 · 宏编辑 / Macro Studio
+
+![五种宏模式 / Five macro modes](docs/assets/promo/04-macro.svg)
+
+![英文实机：宏模式与内容编辑 / Macro mode selection and content editor](docs/assets/gui/04-macro.svg)
+
+## 更多功能 / More Features
+
+### 05 · 配置管理与分享 / Profile Management & Sharing
+
+![英文实机：配置管理与分享 / Profile Management & Sharing](docs/assets/gui/05-profiles.svg)
+
+### 06 · 震动调校 / Vibration Tuning
+
+![英文实机：震动调校 / Vibration Tuning](docs/assets/gui/06-vibration.svg)
+
+## 文档与工具 / Documentation & Tools
+
+<a name="guide"></a>
+
+**安装与使用教程 / User Guide**
+
+- [当前版本安装说明 / Current installation instructions](https://github.com/Murphy605/PadLab/releases/tag/v0.4.2)（中英双语 / Bilingual）
+- 完整中英文新版教程正在整理。/ Updated Chinese and English guides are in preparation.
+- [Historical English setup guide (v0.1.0)](https://github.com/Murphy605/PadLab/blob/2eb65f3125743a06e2304ea7b5607578b970a28d/docs/setup/ENGLISH_SETUP_GUIDE.md) — 仅供历史参考 / Historical reference only.
+
+[开发说明 / Development Notes](docs/DEVELOPMENT.md)（中英双语 / Bilingual）
+
+[参与规则](CONTRIBUTING.zh-CN.md) · [Participation Guidelines](CONTRIBUTING.md)
+
+[开发历程](HISTORY.zh-CN.md) · [Development Journey](HISTORY.md)
+
+[项目历史](docs/PROJECT_HISTORY.zh-CN.md) · [Project History](docs/PROJECT_HISTORY.md)
+
+[D10 接收器固件补丁工具 / Receiver Firmware Patcher](https://github.com/Murphy605/PadLab/releases/tag/v0.1.0)（中英双语发行说明 / Bilingual release notes）
+
+<a name="feedback"></a>
 
 ## 反馈与建议 / Feedback & Issues
 
-[问题反馈 / Report a Bug](https://github.com/Murphy605/PadLab/issues/new?template=bug_report.yml) · [功能建议 / Request a Feature](https://github.com/Murphy605/PadLab/issues/new?template=feature_request.yml) · [全部 Issues / Browse Issues](https://github.com/Murphy605/PadLab/issues)
+<p align="center">
+  <a href="https://github.com/Murphy605/PadLab/issues/new?template=bug_report.yml"><img src="docs/assets/community/report-bug.svg" width="49%" alt="问题反馈 / Report a Bug"></a>
+  <a href="https://github.com/Murphy605/PadLab/issues/new?template=feature_request.yml"><img src="docs/assets/community/request-feature.svg" width="49%" alt="功能建议 / Request a Feature"></a>
+</p>
 
-中文或 English 均可，无需重复提交。 / Either Chinese or English is welcome; no duplicate submission is needed.
+[查看全部 Issues / Browse Issues](https://github.com/Murphy605/PadLab/issues)
 
-## 社区 / Community
+## 加入社区 / Join the Community
 
-**QQ 中文社区：神吹反馈群 `1131983503`** · **[Discord — Join the PadLab community](https://discord.gg/dEBXrFhEK8)**
+<p align="center">
+  <img src="docs/assets/community/qq.svg" width="49%" alt="QQ group 1131983503">
+  <a href="https://discord.gg/dEBXrFhEK8"><img src="docs/assets/community/discord.svg" width="49%" alt="Discord / PadLab Community"></a>
+</p>
 
-日常交流使用社区；需正式追踪的问题请提交 Issues。 / Use the communities for discussion and GitHub Issues for formal tracking.
+---
+
+<p align="center">Copyright © 2026 Murphy605 · PadLab</p>
