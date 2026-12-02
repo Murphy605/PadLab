@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="#features">核心功能 / Features</a> · <a href="#guide">使用教程 / User Guide</a> · <a href="docs/DEVELOPMENT.md">开发说明 / Development Notes</a>（中英双语 / Bilingual）<br>
+  <a href="#features">核心功能 / Features</a> · <a href="#guide">使用教程 / User Guide</a> · <a href="docs/DEVELOPMENT.zh-CN.md">开发说明</a> · <a href="docs/DEVELOPMENT.md">Development Notes</a><br>
   <a href="HISTORY.zh-CN.md">开发历程</a> · <a href="HISTORY.md">Development Journey</a> · <a href="docs/PROJECT_HISTORY.zh-CN.md">项目历史</a> · <a href="docs/PROJECT_HISTORY.md">Project History</a> · <a href="#feedback">反馈与社区 / Community</a>
 </p>
 
@@ -76,7 +76,7 @@
 - 完整中英文新版教程正在整理。/ Updated Chinese and English guides are in preparation.
 - [Historical English setup guide (v0.1.0)](https://github.com/Murphy605/PadLab/blob/2eb65f3125743a06e2304ea7b5607578b970a28d/docs/setup/ENGLISH_SETUP_GUIDE.md) — 仅供历史参考 / Historical reference only.
 
-[开发说明 / Development Notes](docs/DEVELOPMENT.md)（中英双语 / Bilingual）
+[开发说明](docs/DEVELOPMENT.zh-CN.md) · [Development Notes](docs/DEVELOPMENT.md)
 
 [参与规则](CONTRIBUTING.zh-CN.md) · [Participation Guidelines](CONTRIBUTING.md)
 

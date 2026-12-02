@@ -1,65 +1,76 @@
-# 开发说明 / Development Notes
+# PadLab Development Notes
 
-[返回首页 / Back to README](../README.md)
+[简体中文](DEVELOPMENT.zh-CN.md) · [Back to README](../README.md)
 
-## 项目定位 / Project Scope
+## 1. About the Project
 
-PadLab 是独立开源社区项目，目前主要围绕 EasySMX D10 的 PC 体验、体感输入、设备配置和相关工具进行研究与开发。PadLab 这一通用名称为未来可能加入的其他控制器保留空间，不代表目前已支持多个设备型号。PadLab 并非 EasySMX 官方软件，也不代表其官方立场。
+PadLab is an independent open-source controller customization project initiated and maintained by Murphy605. It currently focuses on wired and 2.4 GHz use of the EasySMX D10 on Windows. The project began with PC motion control and gradually expanded into input mapping, stick and trigger tuning, macros, profile management, and related features.
 
-PadLab is an independent open-source community project currently focused on the EasySMX D10, including its PC experience, motion input, device configuration, and related tools. The broader PadLab name leaves room for possible future controller projects; it does not imply current support for multiple controller models. PadLab is not official EasySMX software and does not represent EasySMX.
+PadLab is not official EasySMX software and does not represent EasySMX. The broader name leaves room for future device support; it does not mean that multiple controller models are currently supported.
 
-## 开发方式 / Development Approach
+## 2. Development Approach and Responsibilities
 
-本项目采用 **AI-assisted engineering（AI 辅助工程）** 的开发方式。项目方向、需求定义、产品设计、行为取舍、真实硬件测试、验收和发布决策由项目作者负责。研究、分析、代码实现、测试辅助、工程整理和文档工作中大量使用 AI 工具。
+PadLab is developed through **AI-assisted engineering**. AI is extensively involved in research, design, and implementation, rather than being used only for code completion or documentation. I do not come from a traditional software engineering background, and most of the project's code writing, modifications, and test-tool implementation are carried out by AI.
 
-This project uses an **AI-assisted engineering** workflow. Project direction, requirements, product design, behavioral decisions, physical hardware testing, acceptance, and release decisions are handled by the project author. AI tools are extensively used to assist with research, analysis, implementation, testing, engineering work, and documentation.
+**My responsibilities:**
 
-## 项目原则 / Project Principles
+- Identify practical user needs and define the project direction, feature scope, product behavior, interface design, and interaction requirements.
+- Participate in research and design discussions, evaluate whether proposals meet practical needs, choose which approaches to adopt, revise, or abandon, and authorize implementation.
+- Run builds, tests, and diagnostic tools in my local Windows environment; operate physical controllers and receivers; collect raw data, logs, and screenshots; and evaluate software behavior and in-game experience.
+- Report problems and correct discrepancies based on actual results. Decide which candidate builds to accept, which require further work, and when to release. Handle publishing, project maintenance, and community feedback.
 
-- 面向用户的核心功能免费提供。/ Core user-facing features remain free.
-- 根据真实硬件测试及用户反馈持续改进。/ Development is driven by physical hardware testing and user feedback.
-- 自动化测试通过不等于真实硬件验证通过。/ Passing automated tests does not automatically establish physical hardware validation.
-- 区分已确认事实、实际测试结果、推测及待验证结论。/ Distinguish confirmed facts, actual test results, hypotheses, and unverified conclusions.
-- 涉及手柄、接收器、体感、固件及游戏兼容性的行为，尽可能通过真实硬件测试确认。/ Validate controller, receiver, motion-control, firmware and game-compatibility behavior on physical hardware whenever possible.
+**AI's main responsibilities:**
 
-## AME 与技术历史 / AME & Technical History
+- Research technical references and analyze source code, USB/HID/RF data, firmware, and logs; propose explanations, research hypotheses, and possible solutions.
+- Assist with architecture, motion-processing algorithms, device communication, input mapping, GUI and interaction design, and implement or modify the corresponding code.
+- Develop tests, diagnostic tools, build and release scripts; perform simulations, automated tests, regression checks, and source audits in available execution environments; analyze results returned from local Windows and physical-device testing.
+- Organize version differences, research evidence, engineering handoffs, and release materials; assist with documentation, translation, and promotional assets.
 
-PadLab 中自适应运动引擎（Adaptive Motion Engine，AME）的原始实现由 Murphy605 以 AI 辅助方式研发。具体技术演进见开发历程，不将历史实验结果自动视为当前版本的性能结论。
+This is neither software autonomously developed and released by AI nor a project in which I personally hand-wrote all the code. AI-generated recommendations and implementations can be wrong. I decide which solutions and builds to accept and whether to publish them. This division of responsibilities does not imply that every line of code has received an independent human code review.
 
-The original Adaptive Motion Engine (AME) implementation in PadLab was developed by Murphy605 with AI assistance. See the development journey for its technical evolution; historical experiments are not automatically claims about current-version performance.
+## 3. Engineering Workflow and Validation
 
-[开发历程](../HISTORY.zh-CN.md) · [Development Journey](../HISTORY.md)
+The following workflow has gradually developed over the course of the project:
 
-[项目历史](PROJECT_HISTORY.zh-CN.md) · [Project History](PROJECT_HISTORY.md)
+1. **Establish the baseline and problem.** Start from an accepted engineering build and identify the current requirements, scope of changes, and available evidence.
+2. **Research before implementation.** Investigate the problem using source code, historical data, technical references, and observed behavior. Product source code is not modified without authorization during research. I decide whether to proceed once a proposal is ready for implementation.
+3. **Implement and check.** Modify code within the agreed scope, perform necessary builds, regression tests, and targeted checks, and avoid unrelated changes or unnecessary complexity.
+4. **Validate on Windows and physical hardware.** Run relevant tests in a real Windows environment according to the nature of the change. Conclusions about devices, firmware, sensors, or actual usage require corresponding hardware evidence or hands-on evaluation.
+5. **Accept and release.** Decide whether to finalize a candidate based on test results and actual behavior, retaining the current candidate, relevant evidence, and known issues. Unapproved research proposals do not automatically become the next implementation plan. Public releases and internal candidates are managed separately.
 
-## 反馈、参与与 Fork / Feedback, Participation & Forks
+Automated tests check defined engineering behavior; they are not a substitute for physical-device testing. Passing a test establishes only that the covered behavior meets the test's expectations, not that every hardware revision, system, game, or use case has been validated. In the past, approaches that passed automated testing have still been rejected when physical-device behavior failed to meet expectations.
 
-PadLab 开放源码，但官方主线目前不接受外部代码贡献。欢迎 Bug 报告、兼容性反馈、真实硬件测试、日志与诊断信息、功能建议、协议观察、问题原因分析和技术思路。PadLab 可参考公开分析，并通过自己的维护流程独立实现；外部 Fork 的代码不会自动进入官方主线。
+For example, a community member provided independent hardware testing, RF captures, and source analysis in [Issue #1](https://github.com/Murphy605/PadLab/issues/1). Based on that evidence, the project revisited historical captures and performed targeted hardware tests, ultimately unifying special-button parsing across two known wireless packet layouts in version 0.4.2. This also illustrates the value of community-provided evidence.
 
-PadLab is open source, but the official mainline currently does not accept external code contributions. Bug reports, compatibility feedback, physical hardware tests, logs and diagnostics, feature requests, protocol observations, root-cause analysis and technical ideas are welcome. PadLab may consider public analysis and independently implement solutions through its own maintenance workflow; external fork code does not automatically enter the official mainline.
+## 4. Technology and Provenance
 
-在适用许可证允许的范围内，可以 Fork、研究、修改、编译、使用及再分发。私人修改无需提交回主线。修改版不能冒充 PadLab 官方发布或暗示获得 PadLab 官方认可。
+PadLab does not reinvent the operating system, drivers, every algorithm, or every component from scratch. It combines project-specific implementations with existing technologies.
 
-Within the applicable license terms, users may fork, study, modify, build, use and redistribute the project. Private modifications do not need to be submitted upstream. Modified versions must not be misrepresented as official PadLab releases or imply official endorsement.
+- **Devices and input:** Windows WinUSB is used for device access, together with research into D10 USB and wireless protocols and receiver behavior. ViGEmBus and Nefarius.ViGEm.Client provide virtual Xbox 360 controller output.
+- **Application and distribution:** The application and interface are built using technologies including C#, .NET, and WPF, with resources such as Microsoft Fluent System Icons and the Inno Setup installer tool.
+- **AME:** The Adaptive Motion Engine is the project's motion-data processing component. Its original implementation in PadLab was developed by Murphy605 with AI assistance. AME handles sensor data, timing, abnormal samples, and motion interference. AI assistance here describes the development approach; it does not characterize AME as an AI model or claim ownership of underlying mathematical methods or independent implementations.
+- **Receiver firmware tool:** Receiver Firmware Patcher is a separate tool for processing a supported official receiver firmware file. PadLab does not provide or redistribute official EasySMX firmware. Users must obtain the supported official file themselves before processing it with the tool.
 
-[参与规则](../CONTRIBUTING.zh-CN.md) · [Participation Guidelines](../CONTRIBUTING.md) · [Issues](https://github.com/Murphy605/PadLab/issues)
+See the [Development Journey](../HISTORY.md) for the research process and [Project History](PROJECT_HISTORY.md) for version changes. Historical experimental results should not be treated as current-version performance claims.
 
-## 固件工具与第三方材料 / Firmware Tools & Third-party Material
+## 5. Feedback, Maintenance, and Participation
 
-PadLab 不提供或重新分发 EasySMX 官方固件。Receiver Firmware Patcher 要求用户自行获得对应官方文件，再由工具进行处理。EasySMX 官方固件、官方软件、商标及其他第三方材料保留原有权利与许可。独立发行的 Receiver Firmware Patcher 的许可证不因 PadLab 软件的版权补充声明而改变。
+PadLab's core user-facing features are provided free of charge. Development continues in response to practical needs, hardware testing, and community feedback.
 
-PadLab does not provide or redistribute official EasySMX firmware. Users must obtain the corresponding official file themselves before processing it with Receiver Firmware Patcher. Official EasySMX firmware, software, trademarks and other third-party materials retain their respective rights and licenses. The license of the separately distributed Receiver Firmware Patcher is unchanged by the PadLab software copyright clarification.
+The project is open source, but its official mainline currently does not accept external pull requests. Bug reports, compatibility testing, raw data, diagnostic logs, technical analysis, and feature suggestions are welcome. The project may use this evidence and these ideas to implement solutions through its own maintenance workflow.
 
-## 许可证、商业授权与版权 / License, Commercial Licensing & Copyright
+This maintenance policy does not restrict forking, studying, modifying, using, or redistributing the project as permitted by the GPL, nor does it require private modifications to be submitted upstream. See the [Participation Guidelines](../CONTRIBUTING.md) and use [GitHub Issues](https://github.com/Murphy605/PadLab/issues) for formal issue tracking.
 
-除非另有说明，PadLab 有权授权的原创内容采用 GNU General Public License v3.0 only（GPL-3.0-only）许可。对于不希望受到 GPL 开源义务约束的专有软件、商业产品或 OEM 集成，可另行获得商业授权；具体条款在实际需要时单独协商。PadLab 官方发行免费，符合 GPL 要求的合法商业再分发仍然允许。
+## 6. License and Copyright
 
-Unless otherwise stated, original material that PadLab has the right to license is released under the GNU General Public License v3.0 only (GPL-3.0-only). Separate commercial licensing may be available for proprietary software, commercial products or OEM integrations that do not wish to operate under GPL requirements; terms are negotiated separately when needed. Official PadLab releases are free of charge, and lawful GPL-compliant commercial redistribution remains permitted.
+Unless otherwise stated, original PadLab material that Murphy605 has the right to license is released under **GPL-3.0-only**. Official releases are free of charge, and GPL-compliant commercial redistribution remains permitted. For commercial products, proprietary software, or OEM integrations seeking different licensing terms, separate commercial licensing may be negotiated for material the project author has the right to license.
 
-**Copyright (C) 2026 Murphy605**。原创项目及项目研发：Murphy605（PadLab）。历史版本 v0.1.0 与 v0.2.5 的版权归属补充不改变原 GPL-3.0-only 授权，也不增加第 7 条附加条件。再分发时请遵守适用 GPL 义务并保留准确版权与来源信息。
+Official EasySMX firmware, software, trademarks, and other third-party material retain their respective rights and licenses. The license of the separately distributed Receiver Firmware Patcher is unchanged by the PadLab software copyright clarification. Use of third-party technology and resources does not imply endorsement by their rights holders.
 
-**Copyright (C) 2026 Murphy605.** Original project and project development: Murphy605 (PadLab). Copyright clarifications for historical releases v0.1.0 and v0.2.5 do not change their original GPL-3.0-only grants or add Section 7 terms. Please comply with applicable GPL obligations and retain accurate copyright and origin information when redistributing covered material.
+The copyright and origin clarifications for historical versions v0.1.0 and v0.2.5 do not change their original GPL grants or add terms under Section 7 of GPLv3. Modified or third-party versions must not be misrepresented as official PadLab releases.
 
-完整权威声明 / Full authoritative notices: [LICENSE](../LICENSE) · [COPYRIGHT.txt](../COPYRIGHT.txt) · [Third-party licenses](../licenses/).
+**Copyright (C) 2026 Murphy605.**
 
-[发行记录 / Releases](https://github.com/Murphy605/PadLab/releases) · [v0.1.0](https://github.com/Murphy605/PadLab/releases/tag/v0.1.0) · [v0.2.5](https://github.com/Murphy605/PadLab/releases/tag/v0.2.5)
+Full notices: [LICENSE](../LICENSE) · [COPYRIGHT.txt](../COPYRIGHT.txt) · [Third-party licenses](../licenses/)
+
+Public source code and release files: [GitHub Releases](https://github.com/Murphy605/PadLab/releases)
