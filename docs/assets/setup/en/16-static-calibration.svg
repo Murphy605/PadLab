@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="310" viewBox="0 0 560 310" xml:lang="en"><title>PadLab 0.4.2 source-based UI illustration</title>
+<rect x="0.5" y="0.5" width="559" height="309" rx="10" fill="#F3F7F9" stroke="#D5E0E7"/>
+<text x="16" y="24" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">Calibrate gyroscope</text>
+<text x="536" y="24" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">×</text>
+<rect x="18" y="48" width="524" height="244" rx="12" fill="#FFFFFF" stroke="#D5E0E7"/>
+<text x="42" y="111" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="20" font-weight="600" fill="#21364B" text-anchor="start">Calibrate gyroscope</text>
+<text x="280" y="151" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="15" font-weight="400" fill="#21364B" text-anchor="middle">Place the controller level on a desk and keep it still.</text>
+<text x="280" y="176" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="15" font-weight="400" fill="#21364B" text-anchor="middle">Motion remains off after calibration.</text>
+<rect x="292" y="228" width="104" height="42" rx="8" fill="#FFFFFF" stroke="#D5E0E7"/>
+<text x="344.0" y="254.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="middle">Cancel</text>
+<rect x="406" y="228" width="112" height="42" rx="8" fill="#DDF2EB" stroke="#219781"/>
+<text x="462.0" y="254.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#176C5D" text-anchor="middle">OK</text>
+</svg>

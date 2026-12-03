@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="310" viewBox="0 0 520 310" xml:lang="en"><title>Close PadLab</title>
+<rect x="0.5" y="0.5" width="519" height="309" rx="9" fill="#F3F7F9" stroke="#D5E0E7"/>
+<rect x="1" y="1" width="518" height="35" rx="0" fill="#F3F7F9" stroke="none"/>
+<text x="48" y="23" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Close PadLab</text>
+<image x="16" y="6" width="24" height="24" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCI+PCEtLSBQYWRMYWIgb3JpZ2luYWwgcHJvamVjdCBkZXNpZ247IENvcHlyaWdodCAoQykgMjAyNiBNdXJwaHk2MDU7IEdQTC0zLjAtb25seS4gLS0+PHBhdGggZD0iTTE0IDIwIEg1MSBBMjAgMjAgMCAwIDEgNTEgNjAgSDQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTM2NEIiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNyA0NiBWNjUgQTE1IDE1IDAgMCAwIDQyIDgwIEg4NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjE5NzgxIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4="/><text x="498" y="23" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#21364B">×</text>
+<rect x="16" y="46" width="488" height="248" rx="12" fill="white" stroke="#D5E0E7"/>
+<text x="34" y="92.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#21364B">What should happen when the main window</text>
+<text x="34" y="122.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#21364B">is closed?</text>
+<text x="34" y="135.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#506577">Exiting the app safely releases the virtual controller and WinUSB handles,</text>
+<text x="34" y="154.5" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#506577">but does not automatically restore xusb22. Minimizing keeps the app</text>
+<text x="34" y="174.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#506577">running in the system tray.</text>
+<rect x="34" y="207" width="16" height="16" rx="3" fill="white" stroke="#D5E0E7"/>
+<text x="58" y="220" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#21364B">Don't ask again</text>
+<rect x="34" y="243" width="220" height="42" rx="8" fill="#FFF3F3" stroke="#E8B4B4"/>
+<text x="144.0" y="268.76" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#C53F3F">Exit application</text>
+<rect x="266" y="243" width="220" height="42" rx="8" fill="#DDF2EB" stroke="#219781"/>
+<text x="376.0" y="268.76" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#176C5D">Minimize application</text>
+</svg>

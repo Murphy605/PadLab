@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="780" height="535" viewBox="0 0 780 535" xml:lang="en"><title>PadLab 0.4.2 source-based UI illustration</title>
+<rect x="0.5" y="0.5" width="779" height="534" rx="10" fill="#F3F7F9" stroke="#D5E0E7"/>
+<text x="16" y="23" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">D10 Emergency Toolbox</text>
+<text x="756" y="23" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">×</text>
+<rect x="18" y="48" width="744" height="469" rx="12" fill="#FFFFFF" stroke="#D5E0E7"/>
+<text x="42" y="91" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="20" font-weight="600" fill="#21364B" text-anchor="start">Emergency driver recovery</text>
+<text x="42" y="117" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">Only the currently connected D10 is detected. A forced-recovery button is enabled only after a problem is</text>
+<text x="42" y="133" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">confirmed for that connection. Do not connect both wired and 2.4G at the same time while detecting or</text>
+<text x="42" y="149" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">recovering.</text>
+<rect x="42" y="176" width="412" height="258" rx="10" fill="#F7F9FA" stroke="#D5E0E7"/>
+<text x="60" y="215" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">Current connection mode</text>
+<text x="192" y="215" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="start">Not detected yet</text>
+<text x="60" y="267" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">Current driver</text>
+<text x="192" y="267" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">—</text>
+<text x="60" y="319" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">Device status</text>
+<text x="192" y="319" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">Waiting for detection</text>
+<text x="60" y="361" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">Detection details</text>
+<text x="192" y="361" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">Click "Detect Driver Status"</text>
+<text x="192" y="380" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">below to start a read-only check.</text>
+<text x="476" y="228" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="start">Force-recover current connection</text>
+<rect x="476" y="240" width="238" height="52" rx="8" fill="#FFFFFF" stroke="#D5E0E7"/>
+<text x="595.0" y="271.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#A6B4BF" text-anchor="middle">Force-recover 2.4G driver</text>
+<rect x="476" y="306" width="238" height="52" rx="8" fill="#FFFFFF" stroke="#D5E0E7"/>
+<text x="595.0" y="337.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#A6B4BF" text-anchor="middle">Force-recover wired driver</text>
+<text x="476" y="380" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">A button becomes available only when</text>
+<text x="476" y="397" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">a problem is detected for the</text>
+<text x="476" y="414" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">corresponding connection.</text>
+<rect x="42" y="453" width="412" height="42" rx="8" fill="#F7F9FA" stroke="#D5E0E7"/>
+<circle cx="60" cy="474" r="5" fill="#A6B4BF"/>
+<text x="74" y="479" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="start">Not detected yet</text>
+<rect x="476" y="453" width="238" height="42" rx="8" fill="#DDF2EB" stroke="#219781"/>
+<text x="595.0" y="479.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#176C5D" text-anchor="middle">Detect Driver Status</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="700" viewBox="0 0 940 700" xml:lang="zh-CN"><title>PadLab 0.4.2 源码界面示意</title>
+<rect x="0.5" y="0.5" width="939" height="699" rx="12" fill="#F3F7F9" stroke="#D5E0E7"/>
+<rect x="1" y="1" width="938" height="37" rx="0" fill="#FFFFFF" stroke="none"/>
+<path d="M1 38 L939 38" stroke="#D5E0E7" stroke-width="1"/>
+<text x="14" y="24" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="start">PadLab 设备设置</text>
+<text x="878" y="24" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">—</text>
+<text x="918" y="24" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">×</text>
+<rect x="1" y="39" width="938" height="87" rx="0" fill="#FFFFFF" stroke="none"/>
+<path d="M1 126 L939 126" stroke="#D5E0E7" stroke-width="1"/>
+<text x="28" y="79" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="24" font-weight="600" fill="#21364B" text-anchor="start">设备模式与首次设置</text>
+<text x="28" y="101" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">按步骤完成设备确认和模式切换；首次成功后不再重复拔插。</text>
+<rect x="28" y="148" width="869" height="94" rx="12" fill="#FFFFFF" stroke="#D5E0E7"/>
+<path d="M149 184 L232 184" stroke="#D5E0E7" stroke-width="2"/>
+<circle cx="94" cy="184" r="15" fill="#EDF9F3"/>
+<text x="94" y="189" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="600" fill="#15764D" text-anchor="middle">✓</text>
+<text x="94" y="219" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="600" fill="#21364B" text-anchor="middle">确认设备</text>
+<path d="M342 184 L440 184" stroke="#D5E0E7" stroke-width="2"/>
+<circle cx="287" cy="184" r="15" fill="#EDF9F3"/>
+<text x="287" y="189" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="600" fill="#15764D" text-anchor="middle">✓</text>
+<text x="287" y="219" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="600" fill="#21364B" text-anchor="middle">切换模式</text>
+<path d="M550 184 L635 184" stroke="#D5E0E7" stroke-width="2"/>
+<circle cx="495" cy="184" r="15" fill="#DDF2EB"/>
+<text x="495" y="189" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="600" fill="#176C5D" text-anchor="middle">3</text>
+<text x="495" y="219" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="600" fill="#21364B" text-anchor="middle">重新启动（按需）</text>
+<path d="M745 184 L798 184" stroke="#D5E0E7" stroke-width="2"/>
+<circle cx="690" cy="184" r="15" fill="#F7F9FA"/>
+<text x="690" y="189" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="600" fill="#506577" text-anchor="middle">4</text>
+<text x="690" y="219" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="middle">确认中</text>
+<circle cx="853" cy="184" r="15" fill="#F7F9FA"/>
+<text x="853" y="189" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="600" fill="#506577" text-anchor="middle">5</text>
+<text x="853" y="219" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="middle">完成</text>
+<rect x="28" y="258" width="869" height="394" rx="12" fill="#FFFFFF" stroke="#D5E0E7"/>
+<text x="48" y="299" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="22" font-weight="600" fill="#21364B" text-anchor="start">需要重新启动 Windows</text>
+<rect x="733.0" y="278" width="144.0" height="30" rx="10" fill="#FFF4DC" stroke="none"/>
+<text x="805.0" y="298" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="600" fill="#865510" text-anchor="middle">需要重启</text>
+<text x="48" y="331" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="15" font-weight="400" fill="#21364B" text-anchor="start">Windows 需要重启才能完成这一步。</text>
+<text x="48" y="359" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="400" fill="#506577" text-anchor="start">重启后重新打开本工具；不需要重新拔插设备。</text>
+<path d="M48 382 L877 382" stroke="#D5E0E7" stroke-width="1"/>
+<text x="48" y="414" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="15" font-weight="600" fill="#21364B" text-anchor="start">候选设备</text>
+<text x="877" y="413" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="end">当前检测到 1 个候选</text>
+<rect x="48" y="428" width="829" height="58" rx="10" fill="#DDF2EB" stroke="#219781"/>
+<text x="62" y="452" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="start">候选设备</text>
+<text x="62" y="471" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">328696EE</text>
+<text x="861" y="461" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="600" fill="#176C5D" text-anchor="end">已确认</text>
+<path d="M48 513 L877 513" stroke="#D5E0E7" stroke-width="1"/>
+<text x="48" y="546" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="17" font-weight="600" fill="#21364B" text-anchor="start">重新启动 Windows</text>
+<text x="48" y="568" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="13" font-weight="400" fill="#506577" text-anchor="start">重启后重新打开本工具，流程会继续。</text>
+<rect x="700.5" y="590" width="176.5" height="42" rx="8" fill="#DDF2EB" stroke="#219781"/>
+<text x="788.75" y="616.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#176C5D" text-anchor="middle">立即重新启动 Windows</text>
+<rect x="586.5" y="590" width="104" height="42" rx="8" fill="#FFFFFF" stroke="#D5E0E7"/>
+<text x="638.5" y="616.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="middle">稍后</text>
+<rect x="28" y="668" width="869" height="30" rx="12" fill="#FFFFFF" stroke="#D5E0E7"/>
+<text x="48" y="688" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">›  高级详情</text>
+</svg>

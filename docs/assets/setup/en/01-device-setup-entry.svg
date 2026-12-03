@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="210" viewBox="0 0 940 210" xml:lang="en"><title>PadLab 0.4.2 source-based UI illustration</title>
+<rect x="0" y="0" width="940" height="210" rx="0" fill="#F3F7F9" stroke="none"/>
+<rect x="12" y="12" width="450" height="186" rx="12" fill="#FFFFFF" stroke="#D5E0E7"/>
+<rect x="478" y="12" width="450" height="186" rx="12" fill="#FFFFFF" stroke="#D5E0E7"/>
+<rect x="12" y="12" width="450" height="186" rx="12" fill="none" stroke="#EABBBB"/>
+<rect x="478" y="12" width="450" height="186" rx="12" fill="none" stroke="#219781"/>
+<text x="32" y="50" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="18" font-weight="600" fill="#21364B" text-anchor="start">Emergency Toolbox</text>
+<text x="32" y="77" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">Use only when device-mode switching fails or manual</text>
+<text x="32" y="96" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">recovery is needed.</text>
+<rect x="32" y="134" width="410" height="42" rx="8" fill="#FFF1F1" stroke="#EABBBB"/>
+<text x="237.0" y="160.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#A63232" text-anchor="middle">Open Emergency Toolbox</text>
+<text x="498" y="50" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="18" font-weight="600" fill="#21364B" text-anchor="start">Device Setup</text>
+<text x="498" y="77" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">Switch normally between PadLab mode and Windows</text>
+<text x="498" y="96" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">official mode.</text>
+<rect x="498" y="134" width="410" height="42" rx="8" fill="#DDF2EB" stroke="#219781"/>
+<text x="703.0" y="160.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#176C5D" text-anchor="middle">Open Device Setup</text>
+</svg>

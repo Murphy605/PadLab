@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="320" viewBox="0 0 560 320" xml:lang="en"><title>Calibrating gyroscope</title>
+<rect x="0.5" y="0.5" width="559" height="319" rx="9" fill="#F3F7F9" stroke="#D5E0E7"/>
+<rect x="1" y="1" width="558" height="35" rx="0" fill="#F3F7F9" stroke="none"/>
+<text x="16" y="23" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Calibrating gyroscope</text>
+<rect x="430" y="1" width="129" height="34" rx="0" fill="#F3F7F9" stroke="none"/>
+<text x="544" y="23" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#176C5D">Calibrating</text>
+<rect x="18" y="48" width="524" height="254" rx="12" fill="white" stroke="#D5E0E7"/>
+<text x="280" y="107" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#21364B">Performing first gyro calibration</text>
+<text x="280" y="146.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#21364B">Do not touch the controller. Calibration is saved and motion stays off.</text>
+<text x="280" y="221" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#176C5D">50%</text>
+<rect x="50" y="242" width="460" height="8" rx="4" fill="#E2E9EE" stroke="none"/>
+<rect x="50" y="242" width="230" height="8" rx="4" fill="#219781" stroke="none"/>
+</svg>
