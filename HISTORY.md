@@ -175,9 +175,9 @@ By this point, rather than calling PadLab a motion driver, it made more sense to
 
 ## 11. One Controller Cannot Answer Every Question
 
-Before v0.4.2 was released, [Issue #1](https://github.com/Murphy605/PadLab/issues/1) on GitHub reopened the wireless-protocol excavation site from late July. [@diniskss](https://github.com/diniskss) found that his D10's normal inputs and motion worked in 2.4 GHz mode, but M, M1, and M2 were not detected.
+Before v0.4.2 was released, [Issue #1](https://github.com/Murphy605/PadLab/issues/1) on GitHub reopened the wireless-protocol excavation site from late July. [@diniskss](https://github.com/diniskss) found that the affected D10's normal inputs and motion worked in 2.4 GHz mode, but M, M1, and M2 were not detected.
 
-He tested the hardware with an independent WinUSB reader and provided raw RF data, source-code analysis, and possible solutions. He found that the states of all three buttons were actually present at byte index 13 (zero-based) of the `C0/5C` data. PadLab had been reading them from other locations.
+The contributor tested the hardware with an independent WinUSB reader and provided raw RF data, source-code analysis, and possible solutions. The analysis revealed that the states of all three buttons were actually present at byte index 13 (zero-based) of the `C0/5C` data. PadLab had been reading them from other locations.
 
 Initially, automatic detection of different protocol layouts or a manual layout selector were considered. However, going back through my own captures from late July revealed something more interesting: byte index 13 also carried special-button information in the original layout.
 
