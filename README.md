@@ -24,9 +24,11 @@
 </p>
 
 <p align="center">
-  <a href="#features">核心功能 / Features</a> · <a href="docs/INSTALLATION.zh-CN.md">安装教程</a> | <a href="docs/INSTALLATION.md">Installation Guide</a> · <a href="#feedback">反馈与社区 / Community</a><br>
-  <a href="docs/DEVELOPMENT.zh-CN.md">开发说明</a> | <a href="docs/DEVELOPMENT.md">Development Notes</a> · <a href="HISTORY.zh-CN.md">开发历程</a> | <a href="HISTORY.md">Development Journey</a><br>
-  <a href="docs/PROJECT_HISTORY.zh-CN.md">项目历史</a> | <a href="docs/PROJECT_HISTORY.md">Project History</a>
+  <a href="docs/INSTALLATION.zh-CN.md">安装教程</a> | <a href="docs/INSTALLATION.md">Installation Guide</a>
+</p>
+
+<p align="center">
+  <a href="#features">核心功能 / Features</a>　·　<a href="#guide">文档 / Documentation</a>　·　<a href="#feedback">反馈与社区 / Community</a>
 </p>
 
 <a name="features"></a>
@@ -75,11 +77,11 @@
 
 [开发说明](docs/DEVELOPMENT.zh-CN.md) | [Development Notes](docs/DEVELOPMENT.md)
 
-[参与规则](CONTRIBUTING.zh-CN.md) | [Participation Guidelines](CONTRIBUTING.md)
-
 [开发历程](HISTORY.zh-CN.md) | [Development Journey](HISTORY.md)
 
 [项目历史](docs/PROJECT_HISTORY.zh-CN.md) | [Project History](docs/PROJECT_HISTORY.md)
+
+[参与规则](CONTRIBUTING.zh-CN.md) | [Participation Guidelines](CONTRIBUTING.md)
 
 <a name="feedback"></a>
 
