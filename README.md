@@ -24,8 +24,9 @@
 </p>
 
 <p align="center">
-  <a href="#features">核心功能 / Features</a> · <a href="#guide">使用教程 / User Guide</a> · <a href="docs/DEVELOPMENT.zh-CN.md">开发说明</a> · <a href="docs/DEVELOPMENT.md">Development Notes</a><br>
-  <a href="HISTORY.zh-CN.md">开发历程</a> · <a href="HISTORY.md">Development Journey</a> · <a href="docs/PROJECT_HISTORY.zh-CN.md">项目历史</a> · <a href="docs/PROJECT_HISTORY.md">Project History</a> · <a href="#feedback">反馈与社区 / Community</a>
+  <a href="#features">核心功能 / Features</a> · <a href="docs/INSTALLATION.zh-CN.md">安装教程</a> | <a href="docs/INSTALLATION.md">Installation Guide</a> · <a href="#feedback">反馈与社区 / Community</a><br>
+  <a href="docs/DEVELOPMENT.zh-CN.md">开发说明</a> | <a href="docs/DEVELOPMENT.md">Development Notes</a> · <a href="HISTORY.zh-CN.md">开发历程</a> | <a href="HISTORY.md">Development Journey</a><br>
+  <a href="docs/PROJECT_HISTORY.zh-CN.md">项目历史</a> | <a href="docs/PROJECT_HISTORY.md">Project History</a>
 </p>
 
 <a name="features"></a>
@@ -66,25 +67,19 @@
 
 ![英文实机：震动调校 / Vibration Tuning](docs/assets/gui/06-vibration.svg)
 
-## 文档与工具 / Documentation & Tools
+## 文档 / Documentation
 
 <a name="guide"></a>
 
-**安装与使用教程 / User Guide**
+[安装与设备切换教程](docs/INSTALLATION.zh-CN.md) | [Installation and Device Mode Guide](docs/INSTALLATION.md)
 
-- [当前版本安装说明 / Current installation instructions](https://github.com/Murphy605/PadLab/releases/tag/v0.4.2)（中英双语 / Bilingual）
-- 完整中英文新版教程正在整理。/ Updated Chinese and English guides are in preparation.
-- [Historical English setup guide (v0.1.0)](https://github.com/Murphy605/PadLab/blob/2eb65f3125743a06e2304ea7b5607578b970a28d/docs/setup/ENGLISH_SETUP_GUIDE.md) — 仅供历史参考 / Historical reference only.
+[开发说明](docs/DEVELOPMENT.zh-CN.md) | [Development Notes](docs/DEVELOPMENT.md)
 
-[开发说明](docs/DEVELOPMENT.zh-CN.md) · [Development Notes](docs/DEVELOPMENT.md)
+[参与规则](CONTRIBUTING.zh-CN.md) | [Participation Guidelines](CONTRIBUTING.md)
 
-[参与规则](CONTRIBUTING.zh-CN.md) · [Participation Guidelines](CONTRIBUTING.md)
+[开发历程](HISTORY.zh-CN.md) | [Development Journey](HISTORY.md)
 
-[开发历程](HISTORY.zh-CN.md) · [Development Journey](HISTORY.md)
-
-[项目历史](docs/PROJECT_HISTORY.zh-CN.md) · [Project History](docs/PROJECT_HISTORY.md)
-
-[D10 接收器固件补丁工具 / Receiver Firmware Patcher](https://github.com/Murphy605/PadLab/releases/tag/v0.1.0)（中英双语发行说明 / Bilingual release notes）
+[项目历史](docs/PROJECT_HISTORY.zh-CN.md) | [Project History](docs/PROJECT_HISTORY.md)
 
 <a name="feedback"></a>
 
