@@ -69,7 +69,9 @@ D10 补丁工具的[历史公开源码](https://github.com/Murphy605/PadLab/rele
 
 ## 4. X01：修改手柄固件
 
-仅适用于已验证的 EasySMX X01 BR25 固件布局。本工具启用 M、M1–M4 的特殊键支持，并为首次修改的设备分配八位随机 USB Serial，便于 PadLab 独立识别设备。
+仅适用于已验证的 EasySMX X01 BR25 固件布局。本工具启用 M、M1–M4 的特殊键支持，并为首次修改的设备分配八位随机 USB Serial。
+
+**为什么要修改 USB Serial？** 双机测试中，两台使用相同原厂 USB Serial 的 X01 在 Windows 中只显示一个对应的 USB 根节点；改为不同 Serial 后，两台手柄可以被独立识别。修改 Serial 是为了让 Windows 和 PadLab 能够分别识别和管理多台 X01。
 
 ### 4.1 启动工具并进入下载模式
 

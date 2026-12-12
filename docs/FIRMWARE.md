@@ -69,7 +69,9 @@ This guide does not provide an unverified procedure for restoring the original D
 
 ## 4. X01: modify the controller firmware
 
-Only for the verified EasySMX X01 BR25 firmware layout. The utility enables support for M and M1–M4 and assigns a random eight-digit USB serial during initial modification, allowing PadLab to identify controllers independently.
+Only for the verified EasySMX X01 BR25 firmware layout. The utility enables support for M and M1–M4 and assigns a random eight-digit USB serial during initial modification.
+
+**Why change the USB serial?** In two-controller testing, two X01 units with the same factory USB serial appeared as only one corresponding USB root device in Windows. With different serials, the two controllers could be identified independently. Changing the serial allows Windows and PadLab to identify and manage multiple X01 controllers separately.
 
 ### 4.1 Start the utility and enter download mode
 
