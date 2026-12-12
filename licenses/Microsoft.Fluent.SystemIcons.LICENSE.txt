@@ -1,3 +1,18 @@
+Microsoft Fluent System Icons
+Source: https://github.com/microsoft/fluentui-system-icons
+Pinned source revision used for the R6 navigation vectors: a3de63245b4fa49c30e20d9838593a105affe774
+Assets used (Regular 20px):
+- assets/Home/SVG/ic_fluent_home_20_regular.svg
+- assets/Options/SVG/ic_fluent_options_20_regular.svg
+- assets/Compass Northwest/SVG/ic_fluent_compass_northwest_20_regular.svg
+- assets/Text Bullet List LTR/SVG/ic_fluent_text_bullet_list_ltr_20_regular.svg
+- assets/Pulse/SVG/ic_fluent_pulse_20_regular.svg
+- assets/Settings/SVG/ic_fluent_settings_20_regular.svg
+
+- assets/Phone Vibrate/SVG/ic_fluent_phone_vibrate_20_regular.svg
+
+The SVG path geometry from these seven assets is embedded in the PadLab WPF navigation presentation.
+
 MIT License
 
 Copyright (c) 2020 Microsoft Corporation

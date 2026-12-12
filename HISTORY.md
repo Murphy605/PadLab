@@ -205,6 +205,51 @@ The original question was answered a long time ago. Can the D10 use six-axis mot
 
 I may have over-researched the answer just a little.
 
+## 13. Another archaeological dig: X01
+
+The previous section said that support for another controller was a story for another time. That time arrived rather quickly. EasySMX sent me X01 test hardware free of charge, so my research desk finally held something other than a D10. Thanks to EasySMX. The shovel was back in business.
+
+The first question was not how to move the D10 driver over, but whether it needed to move at all. X01 already used XInput, with native Windows paths for ordinary input and vibration. The solution retained xusb22, read the selected physical reports directly, isolated native input with HidHide and emitted virtual controller output through ViGEm. D10 kept its existing WinUSB path. There was no reason to tear out a working driver just to make both devices look architecturally identical.
+
+## 14. Five buttons that refused to show up
+
+Ordinary buttons worked, but what about M and M1–M4? The ordinary XInput API does not expose their report data. And so the investigation went all the way back from Windows to controller firmware.
+
+Research on the test unit on December 7 confirmed that a compatible BR25 firmware modification could expose all five special buttons independently in physical reports. That capture showed a report rate close to 1,000 Hz. The later direct XUSB reading path meant that users would not need to keep a capture tool running alongside PadLab.
+
+This work benefited from [kagaimiq's jl-uboot-tool](https://github.com/kagaimiq/jl-uboot-tool) for protocol research, communication and loader resources, and from JieLi Technology's public [AC63 SDK](https://github.com/Jieli-Tech/fw-AC63_BT_SDK). With D10 I had dug into the receiver. This time I had gone straight into the controller.
+
+## 15. Two controllers, but Windows says there is one
+
+During the two-device identity observations on December 11, something interesting happened: two X01 units with the same USB serial appeared as only one corresponding USB root device in Windows. With different serials, repeating the connection stages allowed the two physical units to appear independently.
+
+The X01 firmware tool therefore assigns a random eight-digit USB serial as well as exposing the special buttons. Random does not mean globally unique, and collisions are not mathematically impossible. Restoring factory functions removes the patch and restores the reference serial; repatching can produce a new device identity.
+
+Getting this tool into users' hands took several iterations too. The released V1 separates backup, identification and preparation, user confirmation, flashing and readback, packaged as a standalone EXE. Early forward patching received real-device feedback; the final wrapper does not yet have complete acceptance records for restoration and repatching. See the [Firmware Guide](docs/FIRMWARE.md) for the actual workflow.
+
+## 16. From one controller to many
+
+PadLab used to manage one D10. Now X01 had arrived. If the program still pretended that a PC could only ever have one controller, the next device would mean rewriting everything again.
+
+Internal v0.4.3 development on December 9–10 separated registration, runtimes, profiles and mappings by physical device. D10 kept Device Setup while X01 gained explicit takeover and release. The interface followed: the selector switches devices, device management shows serials and offers identification and removal, and each model gets its own available controls and artwork. Profiles remain independent unless users choose to share them.
+
+At the same time, button, stick and trigger mappings got separate entry points, curve nodes became draggable, and profiles gained their own icons, colors and images. There was more software, but users should not have to learn the architecture just to change a button on their second controller.
+
+## 17. Producing a thousand pieces of garbage per second
+
+Internal v0.4.4 focused on reliability and performance. The X01 input loop ran about a thousand times per second. The R4 diagnostic found a fixed 1,088 bytes allocated per frame: over 32 million bytes of temporary allocations in the roughly 30-second measured stage. The controller was not generating garbage. The program was preparing a state snapshot on every frame, even when nobody asked to see it.
+
+R5 changed one thing: create snapshots on demand. The corresponding probe recorded 30,704 frames in its measured stage, all with zero fixed per-frame allocation. UI or diagnostic consumers can still allocate objects on demand, and no end-to-end game latency was measured. It did not mean PadLab suddenly stopped using memory; this particular loop simply stopped constructing an unnecessary snapshot every frame.
+
+Finally R6 cleaned up the remaining generic D10Motion project and assembly names to PadLab. The name finally matched the cover. :)
+
+## 18. 0.4.5: genuinely more than one D10
+
+On December 11, 2026, [v0.4.5](https://github.com/Murphy605/PadLab/releases/tag/v0.4.5) became the public release combining internal v0.4.3 and v0.4.4 work, with manual profile locking for individual devices. The existing D10 features remained; X01 could join via wired XInput with special-button support on compatible firmware. Multi-device management and two independent firmware tools became major parts of this release.
+
+The original question remains: can D10 use motion controls on PC? Yes. Somewhere along the way another question arrived: can an X01 without motion controls use PadLab too? Now that has an answer as well.
+
+As for the next controller... I won't jinx it.
 ---
 
 ## References
@@ -214,5 +259,6 @@ I may have over-researched the answer just a little.
 - Reddit community discussions: [Persistent vehicle steering](https://www.reddit.com/r/NevernessToEverness/comments/1t0dtbb/vehichle_constantly_turning_when_using_gamepad/) · [Vehicle joystick deadzone and swerving issues](https://www.reddit.com/r/NevernessToEverness/comments/1tgopkw/anyone_elses_vehicles_started_to_randomly_swerve/)
 - [PadLab Issue #1: Wireless special-button compatibility](https://github.com/Murphy605/PadLab/issues/1)
 - [PadLab public releases](https://github.com/Murphy605/PadLab/releases)
+- [jl-uboot-tool](https://github.com/kagaimiq/jl-uboot-tool) · [AC63 SDK](https://github.com/Jieli-Tech/fw-AC63_BT_SDK)
 
 The early technical parameters and test results in this document record historical development. They do not directly represent current-version performance or the behavior of every hardware unit. External references concerning NTE are included only to show that similar symptoms were not isolated incidents, not to establish the specific cause of the problem within the game.

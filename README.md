@@ -16,7 +16,9 @@
 <p align="center">
   <strong>面向 Windows 的免费开源手柄配置工具</strong><br>
   Free and open-source controller customization for Windows.<br>
-  当前支持 / Currently supported: <strong>EasySMX D10 · Wired USB / 2.4 GHz</strong>
+  当前支持 / Currently supported:<br>
+  <strong>EasySMX D10 · Wired USB / 2.4 GHz</strong><br>
+  <strong>EasySMX X01 · Wired XInput</strong>
 </p>
 
 <p align="center">
@@ -24,11 +26,16 @@
 </p>
 
 <p align="center">
-  <a href="docs/INSTALLATION.zh-CN.md">安装教程</a> | <a href="docs/INSTALLATION.md">Installation Guide</a>
+  <a href="docs/FIRMWARE.zh-CN.md">固件刷写教程</a> | <a href="docs/FIRMWARE.md">Firmware Guide</a><br>
+  <a href="docs/INSTALLATION.zh-CN.md">安装与设备接入教程</a> | <a href="docs/INSTALLATION.md">Installation Guide</a>
 </p>
 
 <p align="center">
-  <a href="#features">核心功能 / Features</a>　·　<a href="#guide">文档 / Documentation</a>　·　<a href="#feedback">反馈与社区 / Community</a>
+  支持项目 / Support: <a href="https://afdian.com/a/padlab">爱发电</a> · <a href="https://ko-fi.com/murphypadlab">Ko-fi</a>
+</p>
+
+<p align="center">
+  <a href="#features">核心功能 / Features</a>　·　<a href="#guide">文档 / Documentation</a>　·　<a href="#feedback">反馈与社区 / Community</a>　·　<a href="#support">赞助 / Support</a>
 </p>
 
 <a name="features"></a>
@@ -69,11 +76,17 @@
 
 ![英文实机：震动调校 / Vibration Tuning](docs/assets/gui/06-vibration.svg)
 
+### 07 · 多设备管理 / Multi-device Management
+
+![英文实机：设备管理与添加设备 / Manage Devices and Add Device](docs/assets/gui/07-device-management.svg)
+
 ## 文档 / Documentation
 
 <a name="guide"></a>
 
-[安装与设备切换教程](docs/INSTALLATION.zh-CN.md) | [Installation and Device Mode Guide](docs/INSTALLATION.md)
+[固件刷写教程](docs/FIRMWARE.zh-CN.md) | [Firmware Guide](docs/FIRMWARE.md)
+
+[安装与设备接入教程](docs/INSTALLATION.zh-CN.md) | [Installation Guide](docs/INSTALLATION.md)
 
 [开发说明](docs/DEVELOPMENT.zh-CN.md) | [Development Notes](docs/DEVELOPMENT.md)
 
@@ -82,6 +95,8 @@
 [项目历史](docs/PROJECT_HISTORY.zh-CN.md) | [Project History](docs/PROJECT_HISTORY.md)
 
 [参与规则](CONTRIBUTING.zh-CN.md) | [Participation Guidelines](CONTRIBUTING.md)
+
+[发行版本与对应源码 / Releases & Source Code](https://github.com/Murphy605/PadLab/releases)
 
 <a name="feedback"></a>
 
@@ -99,6 +114,29 @@
 <p align="center">
   <img src="docs/assets/community/qq.svg" width="49%" alt="QQ group 1131983503">
   <a href="https://discord.gg/dEBXrFhEK8"><img src="docs/assets/community/discord.svg" width="49%" alt="Discord / PadLab Community"></a>
+</p>
+
+## 鸣谢 / Acknowledgements
+
+感谢 EasySMX（易速马）免费提供 X01 测试样机，为设备适配、固件研究及功能验证提供硬件支持。  
+Thanks to EasySMX for providing X01 test hardware free of charge, supporting device integration, firmware research and functional testing.
+
+感谢 Andrey Grigoryev（kagaimiq）的 [jl-uboot-tool](https://github.com/kagaimiq/jl-uboot-tool) 协议研究及公开通信实现，以及杰理科技公开的 [AC63 SDK](https://github.com/Jieli-Tech/fw-AC63_BT_SDK)。  
+Thanks to Andrey Grigoryev (kagaimiq) for the protocol research and open-source communication implementation in jl-uboot-tool, and to JieLi Technology for publishing the AC63 SDK.
+
+感谢 [diniskss](https://github.com/diniskss) 为 D10 无线兼容性研究提供真机数据与技术分析，也感谢所有参与测试和反馈的社区用户。  
+Thanks to diniskss for real-device data and technical analysis for D10 wireless compatibility, and to everyone in the community who has contributed testing and feedback.
+
+<a name="support"></a>
+
+## 支持项目 / Support PadLab
+
+如果 PadLab 对你有所帮助，欢迎自愿赞助，支持后续开发、新设备适配和测试硬件采购。  
+If you find PadLab useful, voluntary contributions help support continued development, new controller integration and test hardware.
+
+<p align="center">
+  <a href="https://afdian.com/a/padlab"><img src="docs/assets/community/afdian.svg" width="49%" alt="爱发电 / Support PadLab on AFDIAN"></a>
+  <a href="https://ko-fi.com/murphypadlab"><img src="docs/assets/community/ko-fi.svg" width="49%" alt="Ko-fi / Support PadLab"></a>
 </p>
 
 ---
