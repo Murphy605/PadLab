@@ -242,3 +242,39 @@ Related issue: [Issue #1](https://github.com/Murphy605/PadLab/issues/1).
 - Removed unused legacy code and resources to reduce release package size.
 
 This public release includes the cumulative changes from 0.4.1.
+
+## 0.4.3 — Multi-device Architecture and Interface Redesign
+
+**2026-12-09 to 12-10 · Internal version**
+
+- Added physical-device registration, selection, management, vibration identification and independent runtimes, with distinct access paths for D10 and X01.
+- Managed profiles, mappings and runtime state independently for registered devices; improved legacy D10 profile migration.
+- Updated model selection, physical-device confirmation and model-specific interfaces; hid motion features for X01.
+- Separated button, stick and trigger mapping entry points and added discrete trigger mouse-wheel mappings.
+- Added draggable curve nodes, profile text icons, colors and custom images; updated profile sharing while retaining support for reading older exports.
+- Refined controller artwork, labels, scaling quality and interface layouts.
+
+## 0.4.4 — Reliability, Runtime Performance and Project Naming
+
+**2026-12-10 · Internal version**
+
+- Improved profile saving, device switching and related runtime state handling.
+- Optimized multi-device background processing, reducing repeated device observations and unnecessary state construction.
+- Refined profile icon, color and name editing.
+- Changed the high-frequency X01 input loop to construct snapshots on demand, reducing fixed per-frame allocations.
+- Unified project, assembly and generic type naming under PadLab while preserving necessary legacy migration paths.
+
+## 0.4.5 — X01 and Multi-device Support
+
+**2026-12-11 · Public release**
+
+- Added official PadLab support for EasySMX X01 over wired XInput using native xusb22, HidHide and ViGEm takeover; wireless and PadLab motion features are not supported.
+- Released the standalone X01 Firmware Patcher V1 for M and M1–M4 data on compatible BR25 firmware, random USB serials, readback backups and restoration of factory functions.
+- Supported independent profiles, mappings, automatic switching and virtual outputs per device, along with device state and vibration identification.
+- Added manual profile locking. Resume automatic switching through the UI or hold M + D-pad Up (D10) / M + M1 (X01) for one second. Fully exiting PadLab resets the lock.
+- Retained the existing D10 motion, tuning, mapping, macro and vibration features and the V0.5ae receiver requirement.
+- Updated driver setup guidance, prerequisites, corresponding public source, build materials and third-party notices.
+
+This public release includes the cumulative changes from 0.4.3 through 0.4.5. Compatible firmware does not need to be reflashed for normal updates. Complete acceptance records for final X01 tool restoration, repatching and all multi-device scenarios are still missing; public release does not imply that every hardware scenario has been verified.
+
+[Release page](https://github.com/Murphy605/PadLab/releases/tag/v0.4.5)

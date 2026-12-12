@@ -1,76 +1,94 @@
 # PadLab Development Notes
 
-[简体中文](DEVELOPMENT.zh-CN.md) · [Back to README](../README.md)
+[简体中文](DEVELOPMENT.zh-CN.md) · [Project home](../README.md)
 
-## 1. About the Project
+## 1. About the project
 
-PadLab is an independent open-source controller customization project initiated and maintained by Murphy605. It currently focuses on wired and 2.4 GHz use of the EasySMX D10 on Windows. The project began with PC motion control and gradually expanded into input mapping, stick and trigger tuning, macros, profile management, and related features.
+PadLab is an independent, open-source Windows controller customization tool created and maintained by Murphy605. Starting with experiments in D10 motion controls on PC, v0.4.5 now supports EasySMX D10 over wired USB and a compatible 2.4 GHz receiver, and EasySMX X01 over wired XInput. The two models use different device-access paths and are managed independently in a shared interface.
 
-PadLab is not official EasySMX software and does not represent EasySMX. The broader name leaves room for future device support; it does not mean that multiple controller models are currently supported.
+PadLab is not official EasySMX software. Thanks to EasySMX for providing X01 test hardware free of charge. See the [Installation Guide](INSTALLATION.md) and [Firmware Guide](FIRMWARE.md) for compatibility and setup instructions.
 
-## 2. Development Approach and Responsibilities
+## 2. Development approach and responsibilities
 
-PadLab is developed through **AI-assisted engineering**. AI is extensively involved in research, design, and implementation, rather than being used only for code completion or documentation. I do not come from a traditional software engineering background, and most of the project's code writing, modifications, and test-tool implementation are carried out by AI.
+PadLab uses **AI-assisted engineering** with OpenAI ChatGPT. AI is deeply involved in research, design and implementation, not just code completion or editing documentation. I do not come from a traditional software engineering background; most code writing, modifications and test-tool implementation are done by AI.
 
-**My responsibilities:**
+| My responsibilities (Murphy605) | ChatGPT's main responsibilities |
+| --- | --- |
+| Practical needs, project direction, features and interface decisions | Technical research and analysis of protocols, firmware, source code and logs |
+| Research choices, technical trade-offs and authorization of changes | Architecture, motion processing, input logic, interface design and implementation |
+| Local Windows builds and runs, hands-on hardware tests, captures, diagnostics and gaming experience | Build, test and diagnostic tooling, simulation and automated checks in available environments, analysis of returned evidence |
+| Correcting behavior, accepting candidates, publishing and community maintenance | Source review, version differences, engineering handovers, documentation, translation and assets |
 
-- Identify practical user needs and define the project direction, feature scope, product behavior, interface design, and interaction requirements.
-- Participate in research and design discussions, evaluate whether proposals meet practical needs, choose which approaches to adopt, revise, or abandon, and authorize implementation.
-- Run builds, tests, and diagnostic tools in my local Windows environment; operate physical controllers and receivers; collect raw data, logs, and screenshots; and evaluate software behavior and in-game experience.
-- Report problems and correct discrepancies based on actual results. Decide which candidate builds to accept, which require further work, and when to release. Handle publishing, project maintenance, and community feedback.
+The project is neither autonomously developed, accepted and published by AI, nor entirely handwritten by me. I decide which solutions and candidates to accept and when to release them. This does not imply that every line of code has undergone independent manual review.
 
-**AI's main responsibilities:**
+## 3. Runtime architecture
 
-- Research technical references and analyze source code, USB/HID/RF data, firmware, and logs; propose explanations, research hypotheses, and possible solutions.
-- Assist with architecture, motion-processing algorithms, device communication, input mapping, GUI and interaction design, and implement or modify the corresponding code.
-- Develop tests, diagnostic tools, build and release scripts; perform simulations, automated tests, regression checks, and source audits in available execution environments; analyze results returned from local Windows and physical-device testing.
-- Organize version differences, research evidence, engineering handoffs, and release materials; assist with documentation, translation, and promotional assets.
+The main application uses C#, .NET 8 and WPF. The public source contains six projects:
 
-This is neither software autonomously developed and released by AI nor a project in which I personally hand-wrote all the code. AI-generated recommendations and implementations can be wrong. I decide which solutions and builds to accept and whether to publish them. This division of responsibilities does not imply that every line of code has received an independent human code review.
+| Project | Responsibility |
+| --- | --- |
+| `PadLab.Control` | Main interface, profile editing, live previews and device management |
+| `PadLab.Service` | Background runtime, device lifecycles and IPC |
+| `PadLab.Core` | Hardware communication, motion processing, tuning, mapping, macros, vibration and profiles |
+| `PadLab.Protocol` | Data contracts, profile formats, IPC and device identity |
+| `PadLab.DeviceSetup` | Standalone D10 setup interface |
+| `PadLab.DeviceSetup.Core` | Device observation, compatibility checks, driver switching and recovery |
 
-## 3. Engineering Workflow and Validation
+```text
+PadLab.exe (WPF interface)
+  ├─ Launches PadLab.DeviceSetup.exe when needed (D10 driver setup)
+  └─ Named Pipe IPC ↔ PadLab.Service.exe (background process)
+                         └─ MultiDeviceService
+                              ├─ D10 Runtime (WinUSB)
+                              └─ X01 Runtime (XUSB + HidHide)
+```
 
-The following workflow has gradually developed over the course of the project:
+`PadLab.Service.exe` is a background process launched by the main application, not a system service registered with the Windows Service Control Manager. The interface sends configuration and control commands and reads state over named pipes; high-frequency physical input is processed in the background independently of UI refresh. Device Setup handles D10 driver transitions separately and returns to the main application on completion.
 
-1. **Establish the baseline and problem.** Start from an accepted engineering build and identify the current requirements, scope of changes, and available evidence.
-2. **Research before implementation.** Investigate the problem using source code, historical data, technical references, and observed behavior. Product source code is not modified without authorization during research. I decide whether to proceed once a proposal is ready for implementation.
-3. **Implement and check.** Modify code within the agreed scope, perform necessary builds, regression tests, and targeted checks, and avoid unrelated changes or unnecessary complexity.
-4. **Validate on Windows and physical hardware.** Run relevant tests in a real Windows environment according to the nature of the change. Conclusions about devices, firmware, sensors, or actual usage require corresponding hardware evidence or hands-on evaluation.
-5. **Accept and release.** Decide whether to finalize a candidate based on test results and actual behavior, retaining the current candidate, relevant evidence, and known issues. Unapproved research proposals do not automatically become the next implementation plan. Public releases and internal candidates are managed separately.
+## 4. Device access and multi-device runtime
 
-Automated tests check defined engineering behavior; they are not a substitute for physical-device testing. Passing a test establishes only that the covered behavior meets the test's expectations, not that every hardware revision, system, game, or use case has been validated. In the past, approaches that passed automated testing have still been rejected when physical-device behavior failed to meet expectations.
+### D10
 
-For example, a community member provided independent hardware testing, RF captures, and source analysis in [Issue #1](https://github.com/Murphy605/PadLab/issues/1). Based on that evidence, the project revisited historical captures and performed targeted hardware tests, ultimately unifying special-button parsing across two known wireless packet layouts in version 0.4.2. This also illustrates the value of community-provided evidence.
+PadLab mode communicates directly through WinUSB. Wired EP83 carries motion and special-button data. With compatible V0.5ae 2.4 GHz receiver firmware, EP81 carries ordinary input, `C0/5A` provides motion data, `C0/5C` provides RF data used for special buttons, and EP02 carries vibration commands. Motion data passes through AME and the relevant motion mode. Device Setup handles switching and restoring the native driver.
 
-## 4. Technology and Provenance
+### X01
 
-PadLab does not reinvent the operating system, drivers, every algorithm, or every component from scratch. It combines project-specific implementations with existing technologies.
+The native Windows xusb22 driver remains installed. The runtime reads reports from the selected physical XUSB device directly, without keeping USBPcap running. Takeover creates a virtual controller and uses HidHide to isolate physical input; stopping takeover releases its output, mappings and the isolation owned by PadLab. Compatible BR25 R1 modified firmware exposes M and M1–M4 data; mappings and shortcuts depend on device capabilities. X01 does not provide D10 motion controls.
 
-- **Devices and input:** Windows WinUSB is used for device access, together with research into D10 USB and wireless protocols and receiver behavior. ViGEmBus and Nefarius.ViGEm.Client provide virtual Xbox 360 controller output.
-- **Application and distribution:** The application and interface are built using technologies including C#, .NET, and WPF, with resources such as Microsoft Fluent System Icons and the Inno Setup installer tool.
-- **AME:** The Adaptive Motion Engine is the project's motion-data processing component. Its original implementation in PadLab was developed by Murphy605 with AI assistance. AME handles sensor data, timing, abnormal samples, and motion interference. AI assistance here describes the development approach; it does not characterize AME as an AI model or claim ownership of underlying mathematical methods or independent implementations.
-- **Receiver firmware tool:** Receiver Firmware Patcher is a separate tool for processing a supported official receiver firmware file. PadLab does not provide or redistribute official EasySMX firmware. Users must obtain the supported official file themselves before processing it with the tool.
+### Independent devices
 
-See the [Development Journey](../HISTORY.md) for the research process and [Project History](PROJECT_HISTORY.md) for version changes. Historical experimental results should not be treated as current-version performance claims.
+`MultiDeviceService` creates a runtime, application instance, profile repository and mapping repository for each registered physical device. Identity is based on the physical InstanceId, not the XInput player number. Registry and device data are stored under `%LOCALAPPDATA%\PadLab`, with per-device directories under `devices/` keyed by the SHA256 of the InstanceId. The background process still shares device observation, keyboard/mouse output ownership and HidHide management; it does not launch a full separate backend for every controller.
 
-## 5. Feedback, Maintenance, and Participation
+Processed controller input is sent to virtual Xbox 360 controllers via ViGEm, or emitted as keyboard and mouse events according to mappings. Game vibration returns through the corresponding virtual feedback, tuning and physical motor path. Disconnecting releases the virtual output. Concurrent device capacity depends on the system, drivers and device state.
 
-PadLab's core user-facing features are provided free of charge. Development continues in response to practical needs, hardware testing, and community feedback.
+## 5. Core technologies
 
-The project is open source, but its official mainline currently does not accept external pull requests. Bug reports, compatibility testing, raw data, diagnostic logs, technical analysis, and feature suggestions are welcome. The project may use this evidence and these ideas to implement solutions through its own maintenance workflow.
+- **AME (Adaptive Motion Engine):** PadLab's original motion preprocessing implementation covers sample timing, trajectory evidence, optional motor interference cancellation and motion-aware vibration suppression. It does not itself map motion to stick or mouse output; subsequent tilt, gyro mouse and gyro stick logic interpret the processed data. AI describes the development approach, not an online AI model invoked by AME at runtime.
+- **Tuning and input mapping:** apply deadzones, response curves and output processing to sticks and triggers, convert physical input into virtual controller, keyboard/mouse or macro events, and manage output ownership and release.
+- **Macros:** execute sequences of press, release and delay events, with once-on-press, while-held, toggle-loop, segmented and toggle-hold modes.
+- **Profiles:** independently stored profiles and mappings, application associations, import/export and macro sharing. In v0.4.5 a manual profile selection locks that device's profile until automatic switching is resumed; fully exiting PadLab resets the lock.
+- **Vibration and diagnostics:** convert game vibration requests into device commands, with independent motor tuning, testing and previews. Diagnostics record input, output, runtime state and logs. Software output is not a direct measurement of physical motor amplitude.
 
-This maintenance policy does not restrict forking, studying, modifying, using, or redistributing the project as permitted by the GPL, nor does it require private modifications to be submitted upstream. See the [Participation Guidelines](../CONTRIBUTING.md) and use [GitHub Issues](https://github.com/Murphy605/PadLab/issues) for formal issue tracking.
+## 6. Firmware research and technical sources
 
-## 6. License and Copyright
+D10 Receiver Firmware Patcher and X01 Firmware Patcher are separate tools. The D10 tool processes a specified official receiver updater obtained by the user to generate the V0.5ae modification; it does not flash the controller itself. The X01 tool reads and backs up known compatible BR25 firmware, identifies its state, and after confirmation modifies special-button handling and USB serial, verifying each changed sector by readback. Restoring factory functions removes the patch and restores the reference serial; it is not arbitrary BIN flashing or a byte-for-byte restoration of a personal backup. PadLab does not distribute complete vendor firmware in its bundle.
 
-Unless otherwise stated, original PadLab material that Murphy605 has the right to license is released under **GPL-3.0-only**. Official releases are free of charge, and GPL-compliant commercial redistribution remains permitted. For commercial products, proprietary software, or OEM integrations seeking different licensing terms, separate commercial licensing may be negotiated for material the project author has the right to license.
+Thanks to [Andrey Grigoryev (kagaimiq)](https://github.com/kagaimiq) for [jl-uboot-tool](https://github.com/kagaimiq/jl-uboot-tool), whose protocol research, communication implementation and loader resources supported X01 research, and to JieLi Technology for publishing the [AC63 SDK](https://github.com/Jieli-Tech/fw-AC63_BT_SDK). The loader's specific provenance and licensing are documented with the corresponding X01 tool source.
 
-Official EasySMX firmware, software, trademarks, and other third-party material retain their respective rights and licenses. The license of the separately distributed Receiver Firmware Patcher is unchanged by the PadLab software copyright clarification. Use of third-party technology and resources does not imply endorsement by their rights holders.
+The main application uses established technologies including WinUSB, ViGEmBus, Nefarius.ViGEm.Client, HidHide, Microsoft Fluent System Icons and Inno Setup. Third-party components retain their own licenses; see [third-party licenses](../licenses/) and the provenance records in the corresponding public source archive.
 
-The copyright and origin clarifications for historical versions v0.1.0 and v0.2.5 do not change their original GPL grants or add terms under Section 7 of GPLv3. Modified or third-party versions must not be misrepresented as official PadLab releases.
+## 7. Development, validation and building
 
-**Copyright (C) 2026 Murphy605.**
+Development starts from an accepted version. We research problems against actual data and source code before choosing an implementation, then carry out the appropriate builds, automated checks and Windows/hardware testing. I decide when the actual behavior is ready for release. Automated checks and hardware tests cover different layers; public release does not mean every hardware revision or game has been tested. The real-device evidence and analysis supplied by diniskss in [Issue #1](https://github.com/Murphy605/PadLab/issues/1) helped resolve D10 wireless special-button compatibility, an example of valuable community research.
 
-Full notices: [LICENSE](../LICENSE) · [COPYRIGHT.txt](../COPYRIGHT.txt) · [Third-party licenses](../licenses/)
+Public source is distributed through [GitHub Releases](https://github.com/Murphy605/PadLab/releases), not the automatically generated repository Source code ZIP. The v0.4.5 archive `PadLab-v0.4.5-Source.zip` contains all six projects, solution, build configuration, the required DLL and release scripts.
 
-Public source code and release files: [GitHub Releases](https://github.com/Murphy605/PadLab/releases)
+Building requires 64-bit Windows and a .NET 8 SDK compatible with `global.json`; running requires .NET 8 Desktop Runtime x64. Rebuilding the installer requires Inno Setup 7 x64. After extracting the source, follow its `README.md` or use `release/Build_Setup_From_Source.ps1` to rebuild Setup. Internal research handovers are not required. A rebuilt installer need not be byte-identical to the official Setup.
+
+The separate X01 tool source is `X01_Firmware_Patcher_V1_Source.zip` (Python/Tkinter, PyInstaller onedir packaged into one EXE using Inno Setup); follow its own README. The D10 tool retains its [historical standalone source](https://github.com/Murphy605/PadLab/releases/download/v0.1.0/D10_Receiver_Firmware_Patcher_V1_Source.zip).
+
+## 8. Participation and licensing
+
+Official PadLab releases are free of charge. Testing, feedback and research are welcome; see [Participation Guidelines](../CONTRIBUTING.md) for mainline maintenance. Original material the author has the right to license is GPL-3.0-only, and lawful GPL-compliant commercial redistribution remains permitted. Commercial products, proprietary software or OEM integrations seeking different terms may discuss separate licensing for material the author has the right to license.
+
+[Development Journey](../HISTORY.md) · [Project History](PROJECT_HISTORY.md) · [LICENSE](../LICENSE) · [Copyright notice](../COPYRIGHT.txt) · [Third-party licenses](../licenses/)

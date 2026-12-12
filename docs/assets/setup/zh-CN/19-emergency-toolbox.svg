@@ -1,33 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="780" height="535" viewBox="0 0 780 535" xml:lang="zh-CN"><title>PadLab 0.4.2 源码界面示意</title>
-<rect x="0.5" y="0.5" width="779" height="534" rx="10" fill="#F3F7F9" stroke="#D5E0E7"/>
-<text x="16" y="23" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">D10 紧急工具箱</text>
-<text x="756" y="23" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">×</text>
-<rect x="18" y="48" width="744" height="469" rx="12" fill="#FFFFFF" stroke="#D5E0E7"/>
-<text x="42" y="91" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="20" font-weight="600" fill="#21364B" text-anchor="start">驱动紧急恢复</text>
-<text x="42" y="117" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">只检测当前实际连接的 D10。检测确认异常后，只开放对应连接的强制恢复按钮。检测和恢复时请勿同时连接有</text>
-<text x="42" y="133" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">线与 2.4G。</text>
-<text x="42" y="149" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start"/>
-<rect x="42" y="176" width="412" height="258" rx="10" fill="#F7F9FA" stroke="#D5E0E7"/>
-<text x="60" y="215" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">当前连接模式</text>
-<text x="192" y="215" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="start">尚未检测</text>
-<text x="60" y="267" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">当前驱动</text>
-<text x="192" y="267" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">—</text>
-<text x="60" y="319" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">设备状态</text>
-<text x="192" y="319" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">等待检测</text>
-<text x="60" y="361" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">检测说明</text>
-<text x="192" y="361" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">点击底部“检测驱动状态”开始只</text>
-<text x="192" y="380" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="400" fill="#21364B" text-anchor="start">读检查。</text>
-<text x="476" y="228" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="start">强制恢复当前连接</text>
-<rect x="476" y="240" width="238" height="52" rx="8" fill="#FFFFFF" stroke="#D5E0E7"/>
-<text x="595.0" y="271.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#A6B4BF" text-anchor="middle">强制恢复 2.4G 驱动</text>
-<rect x="476" y="306" width="238" height="52" rx="8" fill="#FFFFFF" stroke="#D5E0E7"/>
-<text x="595.0" y="337.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#A6B4BF" text-anchor="middle">强制恢复有线驱动</text>
-<text x="476" y="380" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">按钮仅在检测到对应连接异常时变为白色</text>
-<text x="476" y="397" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start">可点击。</text>
-<text x="476" y="414" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="12" font-weight="400" fill="#506577" text-anchor="start"/>
-<rect x="42" y="453" width="412" height="42" rx="8" fill="#F7F9FA" stroke="#D5E0E7"/>
-<circle cx="60" cy="474" r="5" fill="#A6B4BF"/>
-<text x="74" y="479" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#21364B" text-anchor="start">尚未检测</text>
-<rect x="476" y="453" width="238" height="42" rx="8" fill="#DDF2EB" stroke="#219781"/>
-<text x="595.0" y="479.0" font-family="Microsoft YaHei UI, Segoe UI, Noto Sans CJK SC, Arial, sans-serif" font-size="14" font-weight="600" fill="#176C5D" text-anchor="middle">检测驱动状态</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="535" viewBox="0 0 780 535" xml:lang="zh-CN"><title>PadLab Emergency Toolbox — D10</title><desc>PadLab v0.4.5 source-based vector illustration; not a Windows screenshot.</desc>
+<rect x="0.5" y="0.5" width="779" height="534" rx="10" fill="#F3F7F9" stroke="#D5E0E7" stroke-width="1"/>
+<text x="17" y="23.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">应急工具箱</text>
+<text x="761" y="24.55" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#506577">×</text>
+<rect x="19.5" y="49.5" width="741" height="466" rx="12" fill="#FFFFFF" stroke="#D5E0E7" stroke-width="1"/>
+<text x="44" y="96.4" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#21364B">驱动紧急恢复</text>
+<text x="44" y="124.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">检测当前选中的实际手柄。确认异常后，只开放对应连接的恢复操作。</text>
+<rect x="44.5" y="149.5" width="431" height="281" rx="10" fill="#F7F9FA" stroke="#D5E0E7" stroke-width="1"/>
+<text x="63" y="191.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">当前连接模式</text>
+<text x="195" y="192.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#21364B">尚未检测</text>
+<text x="63" y="236.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">当前驱动</text>
+<text x="195" y="237.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#21364B">—</text>
+<text x="63" y="288.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">设备状态</text>
+<text x="195" y="289.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#21364B">等待检测</text>
+<text x="63" y="329.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">检测说明</text>
+<text x="195" y="331.68" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#21364B">点击底部“检测驱动状态”开始只读检</text>
+<text x="195" y="350.68" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#21364B">查。</text>
+<text x="498" y="206.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#21364B">强制恢复当前连接</text>
+<g opacity="0.42">
+<rect x="498.5" y="223" width="237" height="51" rx="8" fill="#FFFFFF" stroke="#D5E0E7" stroke-width="1"/>
+<text x="617" y="253.68" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#21364B">强制恢复 2.4G 驱动</text>
+</g>
+<g opacity="0.42">
+<rect x="498.5" y="289" width="237" height="51" rx="8" fill="#FFFFFF" stroke="#D5E0E7" stroke-width="1"/>
+<text x="617" y="319.68" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#21364B">强制恢复有线驱动</text>
+</g>
+<text x="498" y="367.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">按钮仅在检测到对应连接异常时变为白色可</text>
+<text x="498" y="384.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">点击。</text>
+<rect x="44.5" y="449.5" width="431" height="41" rx="8" fill="#F7F9FA" stroke="#D5E0E7" stroke-width="1"/>
+<circle cx="63" cy="470" r="5" fill="#A6B4BF"/>
+<text x="77" y="475.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#21364B">尚未检测</text>
+<rect x="498.5" y="449.5" width="237" height="41" rx="8" fill="#DDF2EB" stroke="#219781" stroke-width="1"/>
+<text x="617" y="475.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#176C5D">检测驱动状态</text>
 </svg>
