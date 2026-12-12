@@ -22,6 +22,11 @@
 </p>
 
 <p align="center">
+  <strong>特别感谢 EasySMX（易速马）</strong> 免费提供 X01 测试样机，为 PadLab 的设备适配开发提供硬件支持！<br>
+  <strong>Special thanks to EasySMX</strong> for providing X01 test hardware free of charge to support PadLab's controller integration!
+</p>
+
+<p align="center">
   <strong><a href="https://github.com/Murphy605/PadLab/releases/latest">下载最新版本 / Download latest release</a></strong>
 </p>
 
@@ -31,11 +36,18 @@
 </p>
 
 <p align="center">
-  支持项目 / Support: <a href="https://afdian.com/a/padlab">爱发电</a> · <a href="https://ko-fi.com/murphypadlab">Ko-fi</a>
+  <strong>支持 PadLab / Support PadLab</strong><br>
+  如果你喜欢 PadLab，欢迎请开发者喝杯咖啡，或者给 GPT 龙娘喂点 Token，支持持续开发与更多手柄适配。<br>
+  If you enjoy PadLab, feel free to buy the developer a coffee or feed the GPT dragon girl some tokens — and help bring PadLab to even more controllers.
 </p>
 
 <p align="center">
-  <a href="#features">核心功能 / Features</a>　·　<a href="#guide">文档 / Documentation</a>　·　<a href="#feedback">反馈与社区 / Community</a>　·　<a href="#support">赞助 / Support</a>
+  <a href="https://afdian.com/a/padlab"><img src="docs/assets/community/afdian.svg" width="40%" alt="爱发电 / Support PadLab on AFDIAN"></a>
+  <a href="https://ko-fi.com/murphypadlab"><img src="docs/assets/community/ko-fi.svg" width="40%" alt="Ko-fi / Support PadLab"></a>
+</p>
+
+<p align="center">
+  <a href="#features">核心功能 / Features</a>　·　<a href="#guide">文档 / Documentation</a>　·　<a href="#feedback">反馈与社区 / Community</a>
 </p>
 
 <a name="features"></a>
@@ -118,26 +130,11 @@
 
 ## 鸣谢 / Acknowledgements
 
-感谢 EasySMX（易速马）免费提供 X01 测试样机，为设备适配、固件研究及功能验证提供硬件支持。  
-Thanks to EasySMX for providing X01 test hardware free of charge, supporting device integration, firmware research and functional testing.
-
 感谢 Andrey Grigoryev（kagaimiq）的 [jl-uboot-tool](https://github.com/kagaimiq/jl-uboot-tool) 协议研究及公开通信实现，以及杰理科技公开的 [AC63 SDK](https://github.com/Jieli-Tech/fw-AC63_BT_SDK)。  
 Thanks to Andrey Grigoryev (kagaimiq) for the protocol research and open-source communication implementation in jl-uboot-tool, and to JieLi Technology for publishing the AC63 SDK.
 
 感谢 [diniskss](https://github.com/diniskss) 为 D10 无线兼容性研究提供真机数据与技术分析，也感谢所有参与测试和反馈的社区用户。  
 Thanks to diniskss for real-device data and technical analysis for D10 wireless compatibility, and to everyone in the community who has contributed testing and feedback.
-
-<a name="support"></a>
-
-## 支持项目 / Support PadLab
-
-如果 PadLab 对你有所帮助，欢迎自愿赞助，支持后续开发、新设备适配和测试硬件采购。  
-If you find PadLab useful, voluntary contributions help support continued development, new controller integration and test hardware.
-
-<p align="center">
-  <a href="https://afdian.com/a/padlab"><img src="docs/assets/community/afdian.svg" width="49%" alt="爱发电 / Support PadLab on AFDIAN"></a>
-  <a href="https://ko-fi.com/murphypadlab"><img src="docs/assets/community/ko-fi.svg" width="49%" alt="Ko-fi / Support PadLab"></a>
-</p>
 
 ---
 
