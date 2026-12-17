@@ -31,8 +31,8 @@
 </p>
 
 <p align="center">
-  <a href="docs/FIRMWARE.zh-CN.md">固件刷写教程</a> | <a href="docs/FIRMWARE.md">Firmware Guide</a><br>
-  <a href="docs/INSTALLATION.zh-CN.md">安装与设备接入教程</a> | <a href="docs/INSTALLATION.md">Installation Guide</a>
+  <a href="docs/guides/FIRMWARE.zh-CN.md">固件刷写教程</a> | <a href="docs/guides/FIRMWARE.md">Firmware Guide</a><br>
+  <a href="docs/guides/INSTALLATION.zh-CN.md">安装与设备接入教程</a> | <a href="docs/guides/INSTALLATION.md">Installation Guide</a>
 </p>
 
 <p align="center">
