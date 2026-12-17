@@ -23,7 +23,7 @@ body:
     id: version
     attributes:
       label: Version / 软件版本
-      placeholder: PadLab v0.4.5 / X01 Firmware Patcher V1 / Unknown
+      placeholder: PadLab v0.5.1 / PadLab Firmware Tool v0.1.0 / Unknown
     validations:
       required: true
   - type: textarea

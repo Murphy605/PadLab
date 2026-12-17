@@ -1,0 +1,28 @@
+PadLab Firmware Tool v0.1.0 — Copyright and notices / 版权与声明
+Copyright (C) 2026 Murphy605
+
+PadLab Firmware Tool is an independent, unofficial firmware utility provided free of charge. Murphy605 directs development, makes technical decisions, performs hands-on hardware testing and accepts releases. OpenAI ChatGPT assists with research, programming, review, testing tools, interface design and documentation.
+
+Original PC-side code (including Receiver Core) and original visual resources that the project has the right to license are licensed under GPL-3.0-only. Controller illustrations are based on photographs taken by the developer, with AI assistance. Product designs and trademarks remain with their respective owners.
+
+JieLi transport, CRC and cipher code is ported from jl-uboot-tool by Andrey Grigoryev (kagaimiq), under MIT. BR23 and BR25 loaders are unmodified binaries from historical releases of JieLi's AC63 SDK, under Apache-2.0. See licenses/ for the complete license texts.
+
+D10 original 260610 firmware was extracted from an EasySMX D10 purchased by the developer. V0.1 is based on that firmware and provided free of charge. Rights in the original firmware remain with their respective owners; the original and modified firmware images are not licensed as a whole under the project's GPL grant.
+
+PadLab Firmware Tool 是独立、非官方、免费提供的固件工具。Murphy605 负责项目方向、技术决策、实际硬件测试及版本验收；OpenAI ChatGPT 辅助研究、编程、审计、测试工具、界面设计及文档编写。
+
+项目有权授权的原创 PC 端代码（包括 Receiver Core）及原创视觉资源采用 GPL-3.0-only。手柄示意图基于开发者自行拍摄的照片，经 AI 辅助绘制；产品设计及商标归各自权利人所有。
+
+杰理通信、CRC 及加解密代码移植自 Andrey Grigoryev（kagaimiq）的 jl-uboot-tool，采用 MIT。BR23、BR25 Loader 为杰理 AC63 SDK 历史版本中的未修改二进制，采用 Apache-2.0。完整许可证见 licenses/。
+
+D10 原厂 260610 固件提取自开发者自行购买的 EasySMX D10 手柄。V0.1 基于该原厂固件修改，由 PadLab 项目免费提供。原始固件的知识产权归相应权利人所有，原版及修改版固件镜像不作为整体纳入项目 GPL 授权。
+
+Sources / 来源
+Project: https://github.com/Murphy605/PadLab
+jl-uboot-tool: https://github.com/kagaimiq/jl-uboot-tool
+BR23 Loader (11,264 B; Git blob 99a8dae9717e8fc32d6a61e2ac85f6cb95a88613):
+https://github.com/Jieli-Tech/fw-AC63_BT_SDK/blob/94b46e391338698be20dbd4b02ce47d4127f4d86/cpu/br23/tools/br23loader.bin
+https://github.com/Jieli-Tech/fw-AC63_BT_SDK/blob/94b46e391338698be20dbd4b02ce47d4127f4d86/LICENSE
+BR25 Loader (11,264 B; Git blob 0dff6556b27f0fefdc221472de8191272e7b5bd3):
+https://github.com/Jieli-Tech/fw-AC63_BT_SDK/blob/602089ef7dbf6810e5355839c67cd04f3a1f58ea/cpu/br25/tools/br25loader.bin
+https://github.com/Jieli-Tech/fw-AC63_BT_SDK/blob/602089ef7dbf6810e5355839c67cd04f3a1f58ea/LICENSE

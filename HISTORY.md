@@ -225,7 +225,7 @@ During the two-device identity observations on December 11, something interestin
 
 The X01 firmware tool therefore assigns a random eight-digit USB serial as well as exposing the special buttons. Random does not mean globally unique, and collisions are not mathematically impossible. Restoring factory functions removes the patch and restores the reference serial; repatching can produce a new device identity.
 
-Getting this tool into users' hands took several iterations too. The released V1 separates backup, identification and preparation, user confirmation, flashing and readback, packaged as a standalone EXE. Early forward patching received real-device feedback; the final wrapper does not yet have complete acceptance records for restoration and repatching. See the [Firmware Guide](docs/FIRMWARE.md) for the actual workflow.
+Getting this tool into users' hands took several iterations too. The released V1 separates backup, identification and preparation, user confirmation, flashing and readback, packaged as a standalone EXE. Early forward patching received real-device feedback; the final wrapper does not yet have complete acceptance records for restoration and repatching. The standalone V1 has since been superseded by PadLab Firmware Tool v0.1.0; see the [Firmware Guide](docs/FIRMWARE.md) for the current workflow.
 
 ## 16. From one controller to many
 
@@ -250,6 +250,13 @@ On December 11, 2026, [v0.4.5](https://github.com/Murphy605/PadLab/releases/tag/
 The original question remains: can D10 use motion controls on PC? Yes. Somewhere along the way another question arrived: can an X01 without motion controls use PadLab too? Now that has an answer as well.
 
 As for the next controller... I won't jinx it.
+
+## 19. Getting both wired and wireless transport to 1 kHz
+
+The key to 0.5.0 was not rewriting AME. It was bringing the receiver's ordinary input, motion and M data together in the same EP81 report. Receiver V0.61's 34-byte transport measured near 1 kHz on the host. Controller V0.1, based on 260610, later brought the same transport to wired use. Legacy firmware remains supported; transport is not a claim of a fresh physical sensor sample every millisecond.
+
+0.5.1 refined independent stick input/output, offline removal and diagnostics. The two older firmware utilities also became the standalone C# / WPF PadLab Firmware Tool 0.1.0, covering D10 controller, receiver and X01. FT original code, including Receiver Core, uses GPL-3.0-only.
+
 ---
 
 ## References

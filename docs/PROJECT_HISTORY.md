@@ -278,3 +278,29 @@ This public release includes the cumulative changes from 0.4.1.
 This public release includes the cumulative changes from 0.4.3 through 0.4.5. Compatible firmware does not need to be reflashed for normal updates. Complete acceptance records for final X01 tool restoration, repatching and all multi-device scenarios are still missing; public release does not imply that every hardware scenario has been verified.
 
 [Release page](https://github.com/Murphy605/PadLab/releases/tag/v0.4.5)
+
+
+## 0.4.6 — Wording adjustments
+
+**2026-12-12 · Internal version**
+
+- Refined keyboard and macro wording; no separate public release.
+
+## 0.5.0 — D10 wireless EP81 1 kHz
+
+**2026-12-13 · Internal version**
+
+- Receiver V0.61 combined ordinary input, motion and M data in 34-byte EP81 reports, measured near 1 kHz at the host; retained V0.5ae.
+- Retained AME and motion consumption; host transport is not physical sampling rate.
+
+## 0.5.1 — D10 wired 1 kHz and product refinement
+
+**2026-12-16 product acceptance; 2026-12-17 release-specific acceptance**
+
+- Added controller V0.1 EP81 34-byte 1 kHz support while retaining EP83.
+- Independent hardware input and software output shapes, three output shapes, and revised stick/trigger layouts.
+- Offline device removal with per-device data cleanup; unified diagnostic exports and retired standalone Feedback collector.
+- FT v0.1.0 standalone three-path C# / WPF tool completed technical acceptance; independently versioned.
+- Setup installation, uninstallation and state preservation passed; Source rebuilt independently. The FT R4 source rebuild matched the accepted EXE SHA256; the final R5 completed offline regression, Windows build and user acceptance.
+
+[Release page](https://github.com/Murphy605/PadLab/releases/tag/v0.5.1)

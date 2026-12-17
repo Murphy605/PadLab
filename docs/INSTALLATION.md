@@ -2,15 +2,15 @@
 
 Language: **English** | [简体中文](INSTALLATION.zh-CN.md) | [Firmware Guide](FIRMWARE.md) | [Back to README](../README.md)
 
-For PadLab v0.4.5, EasySMX D10, X01 and Windows x64. This guide covers installation, device registration, driver switching or software takeover, and optional D10 motion calibration. Firmware operations are covered in the separate Firmware Guide. Images are illustrations; actual device IDs, window dimensions and runtime states may differ.
+For PadLab v0.5.1, EasySMX D10, X01 and Windows x64. This guide covers installation, device registration, driver switching or software takeover, and optional D10 motion calibration. Firmware operations are covered in the separate Firmware Guide. Images are illustrations; actual device IDs, window dimensions and runtime states may differ.
 
 ## 1. Download and install
 
-Download the user bundle `PadLab-0.4.5.zip` from the [v0.4.5 release](https://github.com/Murphy605/PadLab/releases/tag/v0.4.5) and extract it completely before installation. The source archive is not an installer.
+Download the user bundle `PadLab-0.5.1.zip` from the [v0.5.1 release](https://github.com/Murphy605/PadLab/releases/tag/v0.5.1) and extract it completely before installation. The source archive is not an installer. The root contains Setup and the standalone FT. The four HTML files in `01_使用教程 - Guides` open the online guides for this release. FT does not require PadLab installation.
 
 ![Extracted release bundle](assets/setup/en/27-release-files.svg)
 
-Open `01_运行依赖 - Prerequisites` and install the prerequisites you do not already have. Skip compatible prerequisites already installed, and restart Windows if requested by an installer.
+Open `02_运行依赖 - Prerequisites` and install the prerequisites you do not already have. Skip compatible prerequisites already installed, and restart Windows if requested by an installer.
 
 ![Prerequisites folder](assets/setup/en/28-prerequisites.svg)
 
@@ -23,7 +23,7 @@ Open `01_运行依赖 - Prerequisites` and install the prerequisites you do not 
 
 Do not manually hide D10 in HidHide. PadLab handles device isolation during X01 takeover.
 
-Return to the bundle root and run `PadLab-v0.4.5-Setup.exe`. Setup checks for the .NET desktop runtime, but does not install external dependencies, flash firmware or switch drivers. Launch PadLab from the Start menu or the optional desktop shortcut after installation. If upgrading from an older release, see Section 9 first.
+Return to the bundle root and run `PadLab-v0.5.1-Setup.exe`. Setup checks for the .NET desktop runtime, but does not install external dependencies, flash firmware or switch drivers. Launch PadLab from the Start menu or the optional desktop shortcut after installation. If upgrading from an older release, see Section 9 first.
 
 ## 2. Prepare your controller
 
@@ -31,11 +31,11 @@ Prepare the appropriate connection and firmware before following the setup secti
 
 | Controller | Requirements | Setup section |
 | --- | --- | --- |
-| D10 wired USB | USB data cable and compatible controller firmware; no receiver update required | Section 4 |
-| D10 2.4 GHz | USB receiver must have compatible V0.5ae firmware | Section 4 |
-| X01 wired XInput | Keep the native Windows xusb22 driver; full M and M1–M4 support is verified with compatible BR25 R1 modified firmware | Section 5 |
+| D10 wired USB | USB data cable; compatible legacy EP83 firmware (500 Hz) or controller V0.1 (EP81 1 kHz); no receiver update required | Section 4 |
+| D10 2.4 GHz | USB receiver must have compatible V0.61 (recommended, 1 kHz) or V0.5ae (legacy) firmware | Section 4 |
+| X01 wired XInput | Keep the native Windows xusb22 driver; full M and M1–M4 support is verified with compatible BR25 modified firmware (FT V0.1 / original R1) | Section 5 |
 
-If the D10 receiver or X01 controller needs modification, follow the appropriate section of the [Firmware Guide](FIRMWARE.md) first, then return here. Do not reflash firmware that is already compatible. X01 wireless operation and other firmware revisions are outside the verified support scope; D10 Bluetooth and Switch modes are not covered by this setup workflow.
+If the D10 controller, D10 receiver or X01 controller needs modification, read the appropriate section of the [Firmware Guide](FIRMWARE.md) before running `PadLab_Firmware_Tool_v0.1.0.exe` from the bundle root. Follow the path for your connection, then return here. Do not reflash firmware that is already compatible. X01 wireless operation and other firmware revisions are outside the verified support scope; D10 Bluetooth and Switch modes are not covered by this setup workflow.
 
 D10 uses Device Setup to switch to WinUSB. X01 retains its native driver and uses HidHide and ViGEm for software takeover. **Do not use the D10 driver-switching workflow on X01.**
 
@@ -127,6 +127,8 @@ Read the compatibility and dependency prompt, confirm the native extra-button as
 
 ![Confirm X01 takeover](assets/setup/en/64-x01-takeover-confirm.svg)
 
+The current dialog still calls the compatible modification “BR25 R1”; FT V0.1 retains that patch behavior.
+
 Wait for takeover to start, then verify that the X01 shows **Managed** in device management. The presence of a “Stop takeover” button alone does not establish that the virtual controller is connected. If the state is Starting takeover or Faulted, see Section 8. The takeover prompt is not firmware identity verification and does not establish compatibility with unverified firmware.
 
 X01 does not support PadLab's D10 motion features; skip Section 6.
@@ -167,7 +169,7 @@ Motion remains off after static calibration. Hold the controller naturally and c
 
 ## 7. Device management and restoration
 
-Switch controllers using the upper-left selector or open **Manage devices** (see the device management illustration in Section 5.3). Each registered device has independent profiles. Use the Serial / ID to distinguish multiple controllers of the same model. When a controller is online and its vibration path is available, click **Identify device** to make it vibrate.
+Switch controllers using the upper-left selector or open **Manage devices** (see the device management image in Section 5.3). Each registered device has independent profiles. Use the Serial / ID to distinguish multiple controllers of the same model. When a controller is online and its vibration path is available, click **Identify device** to make it vibrate.
 
 Manual profile selection locks the profile for the current device. Resume automatic switching from the profile selector, or hold **M + D-pad Up** on D10 / **M + M1** on X01 for one second. Resuming automatic switching does not necessarily return to Desktop; fully exiting PadLab resets the manual lock. The D10 short press of M + D-pad Up is a different operation from this long press.
 
@@ -189,20 +191,20 @@ To remove the firmware patch, see X01 factory function restoration in the [Firmw
 
 ### 7.3 Remove a registered device
 
-In Manage devices, choose the appropriate device and click **Remove**. Removing registration retains profiles. A D10 must be connected and its official driver confirmed; restore the driver first if prompted. For X01 removal, PadLab handles stopping takeover and restoring native input. Multiple X01 controllers need distinct USB serials; restoring and repatching firmware can change device identity.
+In Manage devices, choose the appropriate device and click **Remove**. This permanently deletes this device’s local profiles, calibration and cache. Export profiles you wish to retain first. Adding it again starts with defaults. An online D10 must restore its official driver first; an offline D10 can be removed without changing its Windows driver binding. PadLab handles stopping X01 takeover and restoring native input. Other devices and external exports are retained. Multiple X01 controllers need distinct USB serials; restoration and repatching can change device identity.
 
 ## 8. Troubleshooting
 
 | Situation | What to do |
 | --- | --- |
 | No D10 candidate detected | Check the USB data cable or receiver connection, device mode and compatible firmware; wait for detection to refresh |
-| Wired D10 still missing | Check VID/PID with USBTreeView. `11C0:5506` is not supported by the current setup path; ask EasySMX about the appropriate official D10 controller firmware. Compatibility after updating is not guaranteed. Do not use the receiver patcher on the controller itself |
+| Wired D10 still missing | Check VID/PID with USBTreeView. `11C0:5506` is a known early identity outside the current setup path; see D10 wired controller V0.1 in the Firmware Guide. Do not use a receiver updater on the controller |
 | Unable to uniquely confirm the target | Start again and unplug/reconnect only the same target |
 | Administrator operation canceled | Check the current state before retrying |
 | Restart required or not confirmed | Perform an actual Windows restart (not logout or sleep), open PadLab to resume, and use the manual confirmation entry if required |
 | Code 28 | Restore the official Windows driver as prompted by Device Setup, then set up again |
 | Previous switch or restoration incomplete | Complete the current operation or restore as prompted before switching another target |
-| D10 verification failed | Restore the official driver as prompted; check the actual model and connection. For wireless use, check V0.5ae receiver firmware |
+| D10 verification failed | Restore the official driver as prompted; check the actual model and connection. For wireless use, check V0.61 or V0.5ae receiver firmware; for wired use check the model and controller firmware |
 | X01 takeover unavailable | Check wired XInput, native driver, HidHide, ViGEmBus and the current runtime state |
 | X01 duplicate actions | Confirm that native M1–M4 assignments have been cleared |
 | Multiple X01 identity conflict | Check that USB serials differ; keep only the target connected if needed |
@@ -219,7 +221,7 @@ If normal Device Setup or stopping takeover cannot resolve a problem, select the
 
 ![D10 Emergency Toolbox](assets/setup/en/19-emergency-toolbox.svg)
 
-**X01:** Open Emergency Toolbox in App Settings for the selected X01 and check takeover status. If recovery is available, click **Restore wired native input** and confirm. This stops takeover for the target and releases PadLab's device hiding responsibility without switching the driver. If recovery remains incomplete, check the background service and detect again.
+**X01:** Open Emergency Toolbox in App Settings for the selected X01 and click **Check Takeover Status**. If recovery is available, click **Force Stop Takeover** and confirm. This stops takeover for the target and releases PadLab's device hiding responsibility without switching the driver. If recovery remains incomplete, check the background service and detect again.
 
 ![X01 Emergency Toolbox](assets/setup/en/19-emergency-toolbox-x01.svg)
 
@@ -231,7 +233,7 @@ Before upgrading, fully exit the previous PadLab version (including the tray) an
 
 If no new device registry exists and exactly one previously verified D10 is recorded, PadLab can automatically register it and inherit the legacy configuration. When adding D10 manually, an inheritance prompt may appear if legacy configuration is still available. Declining inheritance does not delete the existing configuration. Newer configuration formats are not guaranteed to work with older releases.
 
-Before uninstalling, restore Windows official mode for D10 devices you want to keep using natively, stop X01 takeover, and confirm completion. Fully exit PadLab and uninstall it through Windows Installed apps. Uninstall does not automatically restore D10 drivers, restore firmware or remove third-party dependencies; user configuration is retained.
+Before uninstalling, restore Windows official mode for D10 devices you want to keep using natively, stop X01 takeover, and confirm completion. Fully exit PadLab and uninstall it through Windows Installed apps. Uninstall does not automatically restore D10 drivers, restore firmware or remove third-party dependencies; user configuration is retained. Uninstalling is different from removing a registered device in Manage devices.
 
 For help, report problems on [GitHub Issues](https://github.com/Murphy605/PadLab/issues) with your Windows version, PadLab version, controller model, connection type, actual device state, reproduction steps and relevant screenshots or diagnostic details.
 

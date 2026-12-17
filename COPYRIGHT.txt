@@ -4,18 +4,15 @@ Copyright (C) 2026 Murphy605
 
 PadLab and its original Adaptive Motion Engine (AME) implementation were developed by Murphy605. OpenAI's ChatGPT has been used throughout development for programming, hardware protocol research, architecture, implementation, review, test tooling, interface design and documentation. Murphy605 directs the project, makes technical decisions, performs hands-on hardware testing and accepts releases.
 
-Original material that Murphy605 has the right to license is released under the GNU General Public License version 3 only (GPL-3.0-only). Historical releases retain their original license terms. This notice does not change previously granted rights or impose additional license conditions under GPLv3 Section 7. See LICENSE in this repository (LICENSE.txt in the source archives).
+Original material that Murphy605 has the right to license in PadLab and PadLab Firmware Tool (including Receiver Core) is released under GPL-3.0-only. Historical releases retain their original license terms. See LICENSE.
 
-Controller illustrations are based on photographs taken by the author and created with AI assistance. The PadLab mark is a project design. The AFDIAN and Ko-fi sponsorship card marks are third-party brand assets, not PadLab original marks. Product designs, brands and trademarks remain the property of their respective rights holders. No ownership is claimed over vendor firmware, official software, mathematical methods or independent implementations.
+Controller illustrations are based on photographs taken by the author and created with AI assistance. The PadLab mark is a project design. Product designs, brands and trademarks remain the property of their respective rights holders.
 
-Third-party components and assets retain their respective licenses. See licenses/README.txt and the notices accompanying the corresponding release archives. Separately distributed firmware tools retain their own applicable licenses.
+Third-party components and assets retain their respective licenses; see licenses/. D10 firmware provenance and FT third-party terms are documented in licenses/FT_COPYRIGHT_AND_NOTICES.txt.
 
-PadLab is an independent, unofficial project, not affiliated with or endorsed by EasySMX. Unofficial modified versions must not be misrepresented as official releases. Official PadLab releases are free of charge; lawful GPL-compliant redistribution, including commercial redistribution, is permitted.
+PadLab is an independent, unofficial project, not affiliated with or endorsed by EasySMX. PadLab releases are free of charge; GPL-compliant redistribution, including commercial redistribution, is permitted for GPL-covered material.
 
 Project: https://github.com/Murphy605/PadLab
-Historical releases (original terms and notices):
-https://github.com/Murphy605/PadLab/releases/tag/v0.1.0
-https://github.com/Murphy605/PadLab/releases/tag/v0.2.5
 
 PadLab 版权声明
 ===============
@@ -23,12 +20,12 @@ Copyright (C) 2026 Murphy605
 
 PadLab 原创项目及自适应运动引擎（AME）的原始实现由 Murphy605 研发。整个开发过程均使用 OpenAI ChatGPT 辅助编程，包括硬件协议研究、软件架构设计、代码实现、源码审计、测试工具开发、界面设计及文档编写。项目方向、技术决策、实际硬件测试及最终版本验收由 Murphy605 负责。
 
-Murphy605 有权授权的原创内容采用 GNU GPL 第 3 版（GPL-3.0-only）许可。历史发行版继续适用原许可；本声明不改变此前已授予的权利，不增加 GPLv3 第 7 条附加条件。完整许可证见仓库 LICENSE（源码发行包中为 LICENSE.txt）。
+PadLab 与 PadLab Firmware Tool（包括 Receiver Core）中 Murphy605 有权授权的原创内容采用 GPL-3.0-only。历史发行版继续适用原许可。完整许可证见 LICENSE。
 
-本项目中的手柄示意图基于作者自行拍摄的照片，经 AI 辅助绘制而成。PadLab 标志为本项目设计。爱发电与 Ko-fi 赞助卡片中的标志属于第三方品牌素材，不属于 PadLab 原创标志。相关产品设计、品牌及商标归其各自权利人所有。本项目不主张厂商固件、官方软件、数学方法或独立实现的所有权。
+本项目中的手柄示意图基于作者自行拍摄的照片，经 AI 辅助绘制而成。PadLab 标志为本项目设计。相关产品设计、品牌及商标归其各自权利人所有。
 
-第三方组件及素材保留各自许可，详见 licenses/README.txt 及对应发行包内的第三方声明。独立发行的固件工具适用各自许可。
+第三方组件及素材保留各自许可，详见 licenses/ 目录。D10 厂商固件及 FT 第三方组件的来源与许可见 licenses/FT_COPYRIGHT_AND_NOTICES.txt。
 
-PadLab 是独立的非官方项目，与 EasySMX 无官方隶属或认可关系。不得将非官方修改版冒充为官方发行版。PadLab 官方发行免费；符合 GPL 要求的合法再分发（包括商业分发）仍然允许。
+PadLab 是独立的非官方项目，与 EasySMX 无官方隶属或认可关系。PadLab 正式发行免费；GPL 覆盖内容可按 GPL 要求再分发（包括商业分发）。
 
 项目：https://github.com/Murphy605/PadLab

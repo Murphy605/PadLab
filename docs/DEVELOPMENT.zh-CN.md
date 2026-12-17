@@ -4,7 +4,7 @@
 
 ## 1. 关于项目
 
-PadLab 是由 Murphy605 发起并维护的独立开源 Windows 手柄配置工具。从 D10 的 PC 六轴体感实验发展到 v0.4.5，目前支持 EasySMX D10 有线及兼容 2.4G 接收器、EasySMX X01 有线 XInput。两种设备使用不同的接入方式，并在统一界面中独立管理。
+PadLab 是由 Murphy605 发起并维护的独立开源 Windows 手柄配置工具。从 D10 的 PC 六轴体感实验发展到 v0.5.1，目前支持 EasySMX D10 有线及兼容 2.4G 接收器、EasySMX X01 有线 XInput。两种设备使用不同的接入方式，并在统一界面中独立管理。
 
 PadLab 不是 EasySMX 官方软件。感谢易速马免费提供 X01 测试样机。具体兼容范围和操作方法见[安装与设备接入教程](INSTALLATION.zh-CN.md)及[固件刷写教程](FIRMWARE.zh-CN.md)。
 
@@ -49,11 +49,11 @@ PadLab.exe（WPF 主界面）
 
 ### D10
 
-在 PadLab 模式下通过 WinUSB 直接与设备通信。有线 EP83 提供运动及特殊键数据；兼容的 V0.5ae 2.4G 接收器通过 EP81 获取普通输入、`C0/5A` 获取六轴、`C0/5C` 获取特殊键相关 RF 数据，通过 EP02 传递震动。运动数据经 AME 及具体体感模式处理。原厂驱动的切换与恢复由 Device Setup 执行。
+PadLab 模式通过 WinUSB 通信。兼容旧有线固件的 EP83 运输约 500Hz；无线 V0.5ae 通过 EP81 读取普通输入、C0/5A 与 C0/5C 获取六轴与特殊键相关数据（共享请求预算约 330Hz）。本体 V0.1 与接收器 V0.61 使用 EP81 34B 扩展报告（普通输入 20B、六轴 12B、M 字节、计数或保留字节），主机运输约 1kHz。5D 能力协商、5E 控制扩展运输启停；有线与无线身份独立。AME 与原运动处理路径保持，运输频率不等于物理采样率或空口新鲜率。Device Setup 负责原厂驱动切换与恢复。
 
 ### X01
 
-保留 Windows 原生 xusb22 驱动，后台读取目标 XUSB 实体报告，不使用常驻 USBPcap 抓包。启用接管时创建虚拟手柄并通过 HidHide 隔离原实体输入；停止接管时释放对应输出、映射和 PadLab 持有的隔离。兼容 BR25 R1 修改固件可提供 M、M1–M4 特殊键数据；普通映射及快捷操作按设备实际支持范围处理。X01 不提供 D10 六轴功能。
+保留 Windows 原生 xusb22 驱动，后台读取目标 XUSB 实体报告，不使用常驻 USBPcap 抓包。启用接管时创建虚拟手柄并通过 HidHide 隔离原实体输入；停止接管时释放对应输出、映射和 PadLab 持有的隔离。兼容 BR25 修改固件（FT V0.1 / 历史 R1）可提供 M、M1–M4 特殊键数据；普通映射及快捷操作按设备实际支持范围处理。X01 不提供 D10 六轴功能。
 
 ### 独立设备管理
 
@@ -66,26 +66,26 @@ PadLab.exe（WPF 主界面）
 - **AME（Adaptive Motion Engine，自适应运动引擎）：** PadLab 自身的运动预处理实现，包括采样时间处理、轨迹证据判断、可选马达干扰消除及运动相关震动抑制。它不直接决定摇杆或鼠标输出，具体倾斜控制、鼠标体感、摇杆体感由后续逻辑解释。AI 指研发方式，不是 AME 在运行时调用在线 AI 模型。
 - **调校与输入映射：** 对摇杆和扳机应用死区、响应曲线及输出处理，将实体输入转换为虚拟手柄、键鼠或宏事件，并处理输出持有与释放。
 - **宏：** 按事件序列执行按下、释放和延时，支持单次、按住循环、开关循环、分段触发和开关保持等触发方式。
-- **配置管理：** 配置及映射随设备独立保存，支持应用关联、导入导出和宏分享。v0.4.5 手动选择配置后锁定该设备，用户可恢复自动切换；完整退出程序后锁定重置。
+- **配置管理：** 配置及映射随设备独立保存，支持应用关联、导入导出和宏分享。手动选择配置后锁定该设备，用户可恢复自动切换；完整退出程序后锁定重置。
 - **震动与诊断：** 将游戏震动请求转换为对应设备的输出命令，支持左右马达调校、测试及预览。诊断记录输入、输出、运行状态及相关日志；软件输出不等于实测马达物理振幅。
 
 ## 6. 固件研究与技术来源
 
-D10 Receiver Firmware Patcher 与 X01 Firmware Patcher 是两个独立工具。D10 工具处理指定的官方接收器升级器，用户自行取得支持的官方文件，再生成 V0.5ae 修改版；不刷手柄本体。X01 工具对已知兼容 BR25 固件读取并保存备份、识别身份，在确认后修改特殊键路径及 USB Serial，并逐扇区回读；恢复原厂功能撤销补丁及恢复参考 Serial，不是任意 BIN 刷写或个人备份的逐字节恢复。PadLab 不随组合包分发完整厂商固件。
+PadLab Firmware Tool v0.1.0 是独立 C# / WPF 单 EXE，统一三条固件路径：D10 有线 V0.1（基于 260610 的 380 KiB 通用程序区，保留私有后部区域）、D10 无线 V0.61/V0.5ae（用户取得指定官方 EXE，再生成升级器）、X01 有线 M 组件扩展 V0.1（完整读取备份、局部补丁及 Serial 修改）。D10 恢复原厂 260610 与 X01 恢复参考 Serial 都不是个人备份还原。FT 不依赖 PL 或 Python，不集成进 PL 安装器。主程序 Setup 不含厂商固件；FT 内嵌 D10 程序区及 BR23/BR25 Loader。FT 原创 PC 端代码（包括 Receiver Core）采用 GPL-3.0-only，固件来源及第三方许可见 [FT 版权与声明](../licenses/FT_COPYRIGHT_AND_NOTICES.txt)。
 
-感谢 [Andrey Grigoryev（kagaimiq）](https://github.com/kagaimiq) 的 [jl-uboot-tool](https://github.com/kagaimiq/jl-uboot-tool) 为 X01 提供协议研究、通信实现及 Loader 资源，感谢杰理科技公开 [AC63 SDK](https://github.com/Jieli-Tech/fw-AC63_BT_SDK)。Loader 的具体来源和许可记录见 X01 工具对应源码及声明。
+感谢 [Andrey Grigoryev（kagaimiq）](https://github.com/kagaimiq) 的 [jl-uboot-tool](https://github.com/kagaimiq/jl-uboot-tool) 为 X01 提供协议研究、通信实现及 Loader 资源，感谢杰理科技公开 [AC63 SDK](https://github.com/Jieli-Tech/fw-AC63_BT_SDK)。Loader 的具体来源和许可记录见 FT 对应源码及声明。
 
 主程序使用 WinUSB、ViGEmBus、Nefarius.ViGEm.Client、HidHide、Microsoft Fluent System Icons 和 Inno Setup 等现有技术。第三方组件保留各自许可，见[第三方许可证](../licenses/)及正式发行对应源码中的来源记录。
 
 ## 7. 开发、验证与构建
 
-日常开发以已验收版本为起点，先对照实际数据和源码研究问题，再决定实施方案；实现后进行相应构建、自动化检查和 Windows/真机验证，由我根据实际行为决定是否收口、发行。自动化检查和硬件测试覆盖不同层次，公开版本也不代表每种硬件修订或游戏都已验证。[Issue #1](https://github.com/Murphy605/PadLab/issues/1) 中 diniskss 的实际数据和分析帮助解决了 D10 无线特殊键兼容性问题，是社区研究参与的一个例子。
+日常开发以已验收版本为起点，先对照实际数据和源码研究问题，再决定实施方案；实现后进行相应构建、自动化检查和 Windows/真机验证，由我根据实际行为决定是否收口、发行。[Issue #1](https://github.com/Murphy605/PadLab/issues/1) 中 diniskss 的实际数据和分析帮助解决了 D10 无线特殊键兼容性问题，是社区研究参与的一个例子。
 
-公开源码随 [GitHub Releases](https://github.com/Murphy605/PadLab/releases) 提供，而不是本仓库的自动生成 Source code ZIP。v0.4.5 对应 `PadLab-v0.4.5-Source.zip`，包含六个项目、解决方案、构建配置、所用 DLL 和发行脚本。
+公开源码随 [GitHub Releases](https://github.com/Murphy605/PadLab/releases) 提供，而不是本仓库的自动生成 Source code ZIP。v0.5.1 对应 `PadLab-v0.5.1-Source.zip`，包含六个项目、解决方案、构建配置、所用 DLL 和发行脚本。
 
-主程序构建需要 64 位 Windows、与 `global.json` 兼容的 .NET 8 SDK，运行需要 .NET 8 Desktop Runtime x64。重新生成安装器需 Inno Setup 7 x64。解压源码后按包内 `README.md` 构建，或者使用 `release/Build_Setup_From_Source.ps1` 生成安装器。无需内部研究交接包。重新构建的 Setup 不要求与正式安装器逐字节相同。
+主程序构建需要 64 位 Windows、与 `global.json` 兼容的 .NET 8 SDK，运行需要 .NET 8 Desktop Runtime x64。重新生成安装器需 Inno Setup 7 x64。解压源码后按包内 `README.md` 构建，或者使用 `release/Build_Setup_From_Source.ps1` 生成安装器。重新构建的 Setup 不要求与正式安装器逐字节相同。
 
-X01 Patcher 独立源码为 `X01_Firmware_Patcher_V1_Source.zip`（Python/Tkinter，PyInstaller onedir + Inno Setup 单 EXE 包装），按其包内 README 构建。D10 工具沿用[历史独立源码](https://github.com/Murphy605/PadLab/releases/download/v0.1.0/D10_Receiver_Firmware_Patcher_V1_Source.zip)。
+FT 对应源码为 `PadLab-Firmware-Tool-v0.1.0-Source.zip`；在 Windows x64、.NET 8 SDK 下运行 `01_Build_EXE.cmd`，生成 framework-dependent 单 EXE。运行只需 .NET 8 Desktop Runtime x64。旧 Patcher 及其源码仍属历史发行。
 
 ## 8. 参与及许可
 

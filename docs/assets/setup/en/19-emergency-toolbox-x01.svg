@@ -1,36 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="535" viewBox="0 0 780 535" xml:lang="en"><title>PadLab Emergency Toolbox — X01</title><desc>PadLab v0.4.5 source-based vector illustration; not a Windows screenshot.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="535" viewBox="0 0 780 535" xml:lang="en"><title>PadLab Emergency Toolbox — X01</title><desc>PadLab v0.5.1 source-based vector illustration; not a Windows screenshot.</desc>
 <rect x="0.5" y="0.5" width="779" height="534" rx="10" fill="#F3F7F9" stroke="#D5E0E7" stroke-width="1"/>
 <text x="17" y="23.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Emergency Toolbox</text>
 <text x="761" y="24.55" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#506577">×</text>
 <rect x="19.5" y="49.5" width="741" height="466" rx="12" fill="#FFFFFF" stroke="#D5E0E7" stroke-width="1"/>
-<text x="44" y="96.4" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#21364B">Emergency driver recovery</text>
-<text x="44" y="124.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Detect the selected physical controller. Recovery is enabled only for its confirmed fault.</text>
+<text x="44" y="96.4" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#21364B">Native input recovery</text>
+<text x="44" y="124.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Check takeover faults and restore native input.</text>
 <rect x="44.5" y="149.5" width="431" height="281" rx="10" fill="#F7F9FA" stroke="#D5E0E7" stroke-width="1"/>
-<text x="63" y="182.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Current connection</text>
-<text x="63" y="199.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">mode</text>
-<text x="195" y="192.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#21364B">Not detected yet</text>
-<text x="63" y="236.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Current driver</text>
-<text x="195" y="237.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#21364B">—</text>
-<text x="63" y="288.44" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Device status</text>
-<text x="195" y="289.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#21364B">Waiting for detection</text>
-<text x="63" y="329.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Detection details</text>
-<text x="195" y="331.68" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#21364B">Click &quot;Detect Driver Status&quot; below to</text>
-<text x="195" y="350.68" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#21364B">start a read-only check.</text>
-<text x="498" y="197.68" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#21364B">Force-recover current connection</text>
-<g opacity="0.42">
-<rect x="498.5" y="214.5" width="237" height="51" rx="8" fill="#FFFFFF" stroke="#D5E0E7" stroke-width="1"/>
-<text x="617" y="245.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#21364B">Force-recover 2.4G driver</text>
-</g>
-<g opacity="0.42">
-<rect x="498.5" y="280.5" width="237" height="51" rx="8" fill="#FFFFFF" stroke="#D5E0E7" stroke-width="1"/>
-<text x="617" y="311.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#21364B">Restore wired native input</text>
-</g>
-<text x="498" y="358.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">A button becomes available only when a</text>
-<text x="498" y="375.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">problem is detected for the corresponding</text>
-<text x="498" y="392.94" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">connection.</text>
 <rect x="44.5" y="449.5" width="431" height="41" rx="8" fill="#F7F9FA" stroke="#D5E0E7" stroke-width="1"/>
 <circle cx="63" cy="470" r="5" fill="#A6B4BF"/>
 <text x="77" y="475.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#21364B">Not detected yet</text>
 <rect x="498.5" y="449.5" width="237" height="41" rx="8" fill="#DDF2EB" stroke="#219781" stroke-width="1"/>
-<text x="617" y="475.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#176C5D">Detect Driver Status</text>
+<text x="617" y="475.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#176C5D">Check Takeover Status</text>
+<text x="63" y="180.18" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#21364B">Check takeover status first.</text>
+<text x="498" y="230.50" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#21364B">Native input recovery</text>
+<g opacity="0.42">
+<rect x="498.5" y="249.00" width="237" height="51" rx="8" fill="#FFFFFF" stroke="#D5E0E7" stroke-width="1"/>
+<text x="617" y="279.68" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#21364B">Force Stop Takeover</text>
+</g>
+<text x="498" y="326.50" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">Available for a recoverable fault. Stops</text>
+<text x="498" y="343.50" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">takeover for this device without</text>
+<text x="498" y="360.50" font-family="Microsoft YaHei UI, Noto Sans CJK SC, Segoe UI, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#506577">changing its driver.</text>
 </svg>

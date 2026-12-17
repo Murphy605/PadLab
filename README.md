@@ -17,7 +17,7 @@
   <strong>面向 Windows 的免费开源手柄配置工具</strong><br>
   Free and open-source controller customization for Windows.<br>
   当前支持 / Currently supported:<br>
-  <strong>EasySMX D10 · Wired USB / 2.4 GHz</strong><br>
+  <strong>EasySMX D10 · Wired USB / 2.4 GHz · EP81 1kHz with compatible firmware</strong><br>
   <strong>EasySMX X01 · Wired XInput</strong>
 </p>
 
@@ -50,6 +50,13 @@
   <a href="#features">核心功能 / Features</a>　·　<a href="#guide">文档 / Documentation</a>　·　<a href="#feedback">反馈与社区 / Community</a>
 </p>
 
+## 本次更新 / What’s new in v0.5.1
+
+- **D10 有线与无线 1kHz / D10 wired and wireless 1kHz:** 本体 V0.1、接收器 V0.61；旧有线 EP83 与无线 V0.5ae 继续兼容。Controller V0.1 and receiver V0.61; legacy wired EP83 and receiver V0.5ae remain supported. 1kHz refers to host report transport, not independent IMU sample rate.
+- **摇杆独立输入与输出 / Independent stick input and output:** 圆形、圆角方形、完整方形软件输出；X01 固定圆角方形硬件输入。Circle, rounded square and full-square software output; fixed rounded-square hardware input on X01.
+- **PadLab Firmware Tool v0.1.0:** 独立 C# / WPF 三合一工具，D10 本体、D10 接收器及 X01 本体。Standalone utility covering D10 controller, D10 receiver and X01 controller. [中文固件教程](docs/FIRMWARE.zh-CN.md) · [Firmware Guide](docs/FIRMWARE.md).
+- **设备移除及诊断 / Device removal and diagnostics:** 支持离线设备移除及独立数据清理，统一诊断导出。Offline removal with per-device data cleanup, unified diagnostic exports. 移除会删除该设备本地配置与校准数据 / Removing a registered device deletes its local profiles and calibration.
+
 <a name="features"></a>
 
 ## 核心功能 / Core Features
@@ -63,6 +70,8 @@
 ### 02 · 摇杆与扳机 / Stick & Trigger Tuning
 
 ![摇杆与扳机调校 / Stick & Trigger Tuning](docs/assets/promo/02-stick-trigger.svg)
+
+圆形、圆角方形和完整方形软件输出可独立于硬件输入设置。Software output can be set to circle, rounded square or full square independently of hardware input. 上图为示意 / Illustration above is conceptual.
 
 ![英文实机：摇杆与扳机调校 / Stick and trigger tuning interface](docs/assets/gui/02-stick-trigger.svg)
 
