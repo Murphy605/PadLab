@@ -171,7 +171,7 @@ On November 30, [v0.4.0](https://github.com/Murphy605/PadLab/releases/tag/v0.4.0
 
 On December 2, [v0.4.2](https://github.com/Murphy605/PadLab/releases/tag/v0.4.2) was released, adding rumble tuning, light and dark themes, and further compatibility fixes and internal cleanup.
 
-By this point, rather than calling PadLab a motion driver, it made more sense to call it a full controller customization tool. For the exact changes in each version, see the [Project History](docs/PROJECT_HISTORY.md). There is no need to recite the changelog here again.
+By this point, rather than calling PadLab a motion driver, it made more sense to call it a full controller customization tool. For the exact changes in each version, see the [public releases](https://github.com/Murphy605/PadLab/releases). There is no need to recite the changelog here again. Between public releases, internal 0.1.1–0.1.2 improved localization, calibration prompts and installer maintenance; 0.2.0–0.2.5 introduced tilt, gyro mouse, gyro stick, unified activation, motion bindings and physical-stick composition; 0.3.0–0.3.5 brought tuning, rapid trigger, live previews, four-direction mapping, macros and sharing together; 0.4.1 introduced dark mode and redesigned the light theme. Those internal milestones remain in the [historical version log at v0.5.1](https://github.com/Murphy605/PadLab/blob/v0.5.1/docs/PROJECT_HISTORY.md).
 
 ## 11. One Controller Cannot Answer Every Question
 
@@ -197,7 +197,7 @@ Motion processing and input logic
 Profiles, mappings, macros, tuning, and user interface
 ```
 
-AME is the motion-data processing part of the project, not the entirety of PadLab. Existing technologies such as WinUSB and ViGEm provide the foundation for device access and virtual controller output. For information about the project's AI-assisted development approach, division of responsibilities, and third-party technologies, see the [Development Notes](docs/DEVELOPMENT.md).
+AME is the motion-data processing part of the project, not the entirety of PadLab. Existing technologies such as WinUSB and ViGEm provide the foundation for device access and virtual controller output. For information about the project's AI-assisted development approach, division of responsibilities, and third-party technologies, see the [Development Notes](../technology/TECHNOLOGY.md).
 
 As for whether other controllers will be supported, that is a story for another time.
 
@@ -225,7 +225,7 @@ During the two-device identity observations on December 11, something interestin
 
 The X01 firmware tool therefore assigns a random eight-digit USB serial as well as exposing the special buttons. Random does not mean globally unique, and collisions are not mathematically impossible. Restoring factory functions removes the patch and restores the reference serial; repatching can produce a new device identity.
 
-Getting this tool into users' hands took several iterations too. The released V1 separates backup, identification and preparation, user confirmation, flashing and readback, packaged as a standalone EXE. Early forward patching received real-device feedback; the final wrapper does not yet have complete acceptance records for restoration and repatching. The standalone V1 has since been superseded by PadLab Firmware Tool v0.1.0; see the [Firmware Guide](docs/FIRMWARE.md) for the current workflow.
+Getting this tool into users' hands took several iterations too. The released V1 separates backup, identification and preparation, user confirmation, flashing and readback, packaged as a standalone EXE. Early forward patching received real-device feedback; the final wrapper does not yet have complete acceptance records for restoration and repatching. The standalone V1 has since been superseded by PadLab Firmware Tool v0.1.0; see the [Firmware Guide](../guides/FIRMWARE.md) for the current workflow.
 
 ## 16. From one controller to many
 
@@ -253,9 +253,17 @@ As for the next controller... I won't jinx it.
 
 ## 19. Getting both wired and wireless transport to 1 kHz
 
-The key to 0.5.0 was not rewriting AME. It was bringing the receiver's ordinary input, motion and M data together in the same EP81 report. Receiver V0.61's 34-byte transport measured near 1 kHz on the host. Controller V0.1, based on 260610, later brought the same transport to wired use. Legacy firmware remains supported; transport is not a claim of a fresh physical sensor sample every millisecond.
+0.4.6 was just a small English wording cleanup for things like keyboard and macro controls. Then I went back to the D10 receiver: ordinary input was already running on EP81, so why were motion and M buttons still queueing up on EP0? The old V0.5ae shared a request budget of around 330 Hz between two control requests. The idea for 0.5.0 was not to make AME smarter, but to carry all three kinds of data in the same report.
 
-0.5.1 refined independent stick input/output, offline removal and diagnostics. The two older firmware utilities also became the standalone C# / WPF PadLab Firmware Tool 0.1.0, covering D10 controller, receiver and X01. FT original code, including Receiver Core, uses GPL-3.0-only.
+That became wireless V0.61. Ordinary reports remain 20B; takeover probes with 5D, switches to 34B with 5E, and switches back on release. Motion and M data arrive at the PC alongside ordinary input, with measured host transport near 1 kHz. Somehow wireless was now faster than the old wired EP83 path at around 500 Hz. :) That is USB transport, not a guarantee of a fresh physical IMU sample every millisecond.
+
+Naturally, another archaeological dig arrived. The [Issue #2](https://github.com/Murphy605/PadLab/issues/2) reporter had flashed official 251027 on a newer D10, after which motion no longer worked normally. My older unit did not have that problem; an even earlier `11C0:5506` firmware had EP83 but delivered no valid motion/M data. I bought a newer unit, read the factory flash and found the 260610 base. Controller V0.1, based on it, brought 34B transport to wired USB, verified on old and new samples while retaining the legacy paths.
+
+Then came a practical question: D10 controller, D10 receiver, X01 — was every new archaeological dig going to need its own tool? The two older utilities and the new wired route became the standalone C# / WPF PadLab Firmware Tool 0.1.0. The two controller routes read and flash through their respective loaders; the receiver route generates a modified official updater. FT original code, including Receiver Core, uses GPL-3.0-only.
+
+0.5.1 also refined independent stick input/output, offline removal and diagnostics. Neither 0.4.6 nor 0.5.0 was separately released; [v0.5.1](https://github.com/Murphy605/PadLab/releases/tag/v0.5.1) was published on December 17, 2026, bringing the work together.
+
+That day the [Issue #2 reporter](https://github.com/Murphy605/PadLab/issues/2#issuecomment-7804166359) confirmed calibration and motion activation on both wired USB and 2.4 GHz with V0.1, and both receiver V0.5ae and V0.61 worked. V0.61 felt faster to him, though he had not yet played a game or submitted an independent rate measurement. At least the controller that started out unable to use motion could use it in PadLab again.
 
 ---
 

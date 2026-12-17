@@ -21,6 +21,6 @@ This maintenance policy does not restrict the applicable license rights to study
 
 Remove sensitive information before posting publicly, and do not upload material you have no right to distribute (such as complete vendor firmware or private credentials). For security vulnerabilities or hardware-damage risks, please do not publicly post full exploitation details.
 
-[LICENSE](LICENSE) · [Copyright notice](COPYRIGHT.txt) · [Development Notes](docs/DEVELOPMENT.md)
+[LICENSE](LICENSE) · [Copyright notice](COPYRIGHT.txt) · [Technology and Development](docs/technology/TECHNOLOGY.md)
 
 Thanks to everyone who contributes testing, feedback and research.

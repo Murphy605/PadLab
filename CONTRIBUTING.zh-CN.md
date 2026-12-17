@@ -21,6 +21,6 @@ PadLab 开放源码，但官方主线目前不接受外部 Pull Request（包括
 
 公开反馈前请移除敏感信息，不上传无权公开的材料（例如厂商完整固件或私有凭据）。涉及安全漏洞或设备损坏风险时，请勿直接公开完整利用细节。
 
-[LICENSE](LICENSE) · [版权声明](COPYRIGHT.txt) · [开发说明](docs/DEVELOPMENT.zh-CN.md)
+[LICENSE](LICENSE) · [版权声明](COPYRIGHT.txt) · [技术与开发说明](docs/technology/TECHNOLOGY.zh-CN.md)
 
 感谢所有参与测试、反馈和研究的用户。
